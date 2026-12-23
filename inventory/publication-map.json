@@ -553,7 +553,7 @@
     "effectivelyHidden": false,
     "proposedUrl": "/tech-tools/hybrid-meetings/",
     "status": "preview-public",
-    "reason": "Editorial content migrated; source visibility retained here for publication review.",
+    "reason": "Published as a short introduction linking to the standalone Hybrid Meeting Playbook overview, setup checklist and operating manual; original imported article retained in Git history.",
     "blocks": 32,
     "tables": 0,
     "commentThreads": 1,

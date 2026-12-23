@@ -52,3 +52,6 @@ The React SPA fallback is scoped to `/bylaws/*`; the old global homepage fallbac
 
 
 Header update: following the initial byte-identical migration, the user requested the homepage-style white `demclubs.org` wordmark linking to `/`. Only header markup and wordmark styling changed in React. Current built files are recorded in `bylaws-approved-output.json`; the original baseline is retained in the private archive.
+
+
+Hybrid Meetings integration: `/tech-tools/hybrid-meetings/` now provides a short introduction and three links to the standalone guide at `hybrid.rubywhite.com`. That guide is maintained in `rubywhite/hybrid-meetings`; the original imported article remains in this repository’s Git history. The existing page URL and Tech Tools navigation are retained.
