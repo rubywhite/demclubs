@@ -1,0 +1,7 @@
+---
+import {entries} from '../lib/content.js';
+const {group,current}=Astro.props;
+const root=group==='manual'?'/club-manual/':group==='tools'?'/tech-tools/':'/resources/';
+const list=entries.filter(e=>e.group===group && e.url!=='/' && e.url!==root);
+---
+<nav aria-label={group==='manual'?'Club Manual contents':group==='tools'?'Tech Tools contents':'Resources contents'}><a class="contents-title" href={root}> {group==='manual'?'Club Manual':group==='tools'?'Tech Tools':'Resources'}</a><ul class="contents-list">{list.map(e=><li class:list={{nested:e.parent!==root && e.parent!=='/'}}><a href={e.url} aria-current={current===e.url?'page':undefined}>{e.title}</a></li>)}</ul></nav>

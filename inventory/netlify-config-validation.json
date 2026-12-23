@@ -1,0 +1,5 @@
+{
+  "officialSchema": "https://open-api.netlify.com/netlify.schema.json",
+  "checked": "Configured property names, scalar types, arrays, objects and enums against official schema; dev settings checked against Netlify documentation",
+  "failures": []
+}

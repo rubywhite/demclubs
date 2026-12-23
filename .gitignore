@@ -11,3 +11,8 @@ vite.config.d.ts
 netlify/functions/*.js
 netlify/functions/*.d.ts
 .DS_Store
+
+.build/
+website/.astro/
+.impeccable/review/
+private-inventory/

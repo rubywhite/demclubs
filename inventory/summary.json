@@ -1,0 +1,22 @@
+{
+  "sourcePages": 74,
+  "individuallyHidden": 27,
+  "effectivelyHidden": 43,
+  "tablesAndViews": 24,
+  "baseTables": 11,
+  "rowsAndViewRowsExported": 831,
+  "uniqueAssetReferences": 235,
+  "publicPreviewAssetReferences": 30,
+  "assetsCopied": 26,
+  "existingTrackedFilesInventoried": 116,
+  "publicationStatuses": {
+    "preview-public": 45,
+    "preview-official-lookup; submissions-private": 1,
+    "hold-hidden-empty": 1,
+    "hold-live-feed-design": 1,
+    "hold-public-field-review": 8,
+    "hold-hidden-review": 11,
+    "private-admin": 7
+  },
+  "rawExportLocation": "/Users/johnloughlin/Documents/GitHub/demclubs-migration-private"
+}

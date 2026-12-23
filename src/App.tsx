@@ -199,9 +199,8 @@ export default function App() {
     <div className="app-shell">
       <a className="skip-link" href={view === "documentation" ? "#documentation-content" : "#current-decision"}>{view === "documentation" ? (project.locale === "en" ? "Skip to documentation" : "Ir a la documentación") : t.skip}</a>
       <header className="masthead">
-        <a className="brand" href="/bylaws/" aria-label={`${t.title} ${t.product}`}>
-          <span className="brand-mark" aria-hidden="true">D</span>
-          <span><strong>{t.title}</strong><small>{t.product}</small></span>
+        <a className="brand" href="/" aria-label={project.locale === "en" ? "demclubs.org — Home" : "demclubs.org — Inicio"}>
+          <span><strong>demclubs.org</strong><small>{t.product}</small></span>
         </a>
         {view === "documentation" ? <a className="docs-back" href="/bylaws/">{project.locale === "en" ? "Open the builder" : "Abrir el constructor"}<ArrowRight size={16} /></a> : <div className="mode-switch" aria-label={project.locale === "en" ? "Project mode" : "Modo del proyecto"}>
           <button aria-pressed={project.mode === "new"} className={project.mode === "new" ? "active" : ""} onClick={() => update({ mode: "new" })}>{t.new}</button>

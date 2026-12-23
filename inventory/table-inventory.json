@@ -1,0 +1,3162 @@
+[
+  {
+    "source": "tables/grid-Ub9y9Ui-EK",
+    "name": "Quorum",
+    "kind": "Standard",
+    "sourceTable": null,
+    "expectedRows": 6,
+    "exportedRows": 6,
+    "sourcePages": [
+      "pages/section-ubJD1AjekB"
+    ],
+    "columns": [
+      {
+        "name": "Quorum",
+        "computed": false
+      },
+      {
+        "name": "#Officers",
+        "computed": false
+      },
+      {
+        "name": "#Members in good standing",
+        "computed": false
+      },
+      {
+        "name": "#Officers +10%",
+        "computed": true
+      },
+      {
+        "name": "#Officers +20%",
+        "computed": true
+      },
+      {
+        "name": "> 50%",
+        "computed": true
+      }
+    ],
+    "views": [
+      {
+        "name": "Quorum",
+        "layout": "default grid",
+        "hiddenColumns": 1,
+        "hasFilter": false
+      }
+    ],
+    "publication": "preview-static-table"
+  },
+  {
+    "source": "tables/grid-3kBrDrbyjl",
+    "name": "Majority and Super-Majority Vote Thresholds",
+    "kind": "Standard",
+    "sourceTable": null,
+    "expectedRows": 6,
+    "exportedRows": 6,
+    "sourcePages": [
+      "pages/section-ubJD1AjekB"
+    ],
+    "columns": [
+      {
+        "name": "Thresholds",
+        "computed": false
+      },
+      {
+        "name": "#Voting members",
+        "computed": false
+      },
+      {
+        "name": ">50%",
+        "computed": true
+      },
+      {
+        "name": ">60%",
+        "computed": true
+      },
+      {
+        "name": "Two-thirds",
+        "computed": true
+      },
+      {
+        "name": ">70%",
+        "computed": true
+      }
+    ],
+    "views": [
+      {
+        "name": "Majority and Super-Majority Vote Thresholds",
+        "layout": "default grid",
+        "hiddenColumns": 1,
+        "hasFilter": false
+      }
+    ],
+    "publication": "preview-static-table"
+  },
+  {
+    "source": "tables/grid--rnuDRLir9",
+    "name": "Files for Download",
+    "kind": "Standard",
+    "sourceTable": null,
+    "expectedRows": 13,
+    "exportedRows": 13,
+    "sourcePages": [
+      "pages/section-UFbdFLEu5J"
+    ],
+    "columns": [
+      {
+        "name": "Name",
+        "computed": false
+      },
+      {
+        "name": "Author",
+        "computed": false
+      },
+      {
+        "name": "PDF",
+        "computed": false
+      },
+      {
+        "name": "Powerpoint",
+        "computed": false
+      },
+      {
+        "name": "Date",
+        "computed": false
+      }
+    ],
+    "views": [
+      {
+        "name": "Files for Download",
+        "layout": "detail",
+        "hiddenColumns": 0,
+        "hasFilter": false
+      }
+    ],
+    "publication": "preview-static-table"
+  },
+  {
+    "source": "tables/grid-_sIBIJ-bge",
+    "name": "Form Results",
+    "kind": "Standard",
+    "sourceTable": null,
+    "expectedRows": 3,
+    "exportedRows": 3,
+    "sourcePages": [
+      "pages/section-On2Bo_Cx7A"
+    ],
+    "columns": [
+      {
+        "name": "Address",
+        "computed": false
+      },
+      {
+        "name": "City",
+        "computed": false
+      },
+      {
+        "name": "Zip",
+        "computed": false
+      },
+      {
+        "name": "Address on one lline",
+        "computed": true
+      },
+      {
+        "name": "State",
+        "computed": false
+      },
+      {
+        "name": "AD",
+        "computed": true
+      }
+    ],
+    "views": [
+      {
+        "name": "Form Results",
+        "layout": "default grid",
+        "hiddenColumns": 1,
+        "hasFilter": false
+      }
+    ],
+    "publication": "hold-private-review"
+  },
+  {
+    "source": "pages/section-On2Bo_Cx7A/tables/table--SBj_h81TY",
+    "name": "Form",
+    "kind": "Standard",
+    "sourceTable": "tables/grid-_sIBIJ-bge",
+    "expectedRows": 0,
+    "exportedRows": 0,
+    "sourcePages": [
+      "pages/section-On2Bo_Cx7A"
+    ],
+    "columns": [
+      {
+        "name": "Address",
+        "computed": false
+      },
+      {
+        "name": "City",
+        "computed": false
+      },
+      {
+        "name": "Zip",
+        "computed": false
+      },
+      {
+        "name": "Address on one lline",
+        "computed": true
+      },
+      {
+        "name": "State",
+        "computed": false
+      },
+      {
+        "name": "AD",
+        "computed": true
+      }
+    ],
+    "views": [
+      {
+        "name": "Form",
+        "layout": "form",
+        "hiddenColumns": 3,
+        "hasFilter": false
+      }
+    ],
+    "publication": "hold-private-review"
+  },
+  {
+    "source": "tables/grid-KNHLeoccu-",
+    "name": "Table 1",
+    "kind": "Standard",
+    "sourceTable": null,
+    "expectedRows": 6,
+    "exportedRows": 6,
+    "sourcePages": [
+      "pages/section-LkVcSf3dDc"
+    ],
+    "columns": [
+      {
+        "name": "Column 1",
+        "computed": false
+      },
+      {
+        "name": "Column 2",
+        "computed": false
+      },
+      {
+        "name": "Column 3",
+        "computed": false
+      },
+      {
+        "name": "Column 4",
+        "computed": false
+      }
+    ],
+    "views": [
+      {
+        "name": "Table 1",
+        "layout": "default grid",
+        "hiddenColumns": 0,
+        "hasFilter": false
+      }
+    ],
+    "publication": "preview-static-table"
+  },
+  {
+    "source": "tables/grid-sync-1003-Event",
+    "name": "Club Meetings",
+    "kind": "Sync",
+    "sourceTable": null,
+    "expectedRows": 100,
+    "exportedRows": 100,
+    "sourcePages": [
+      "pages/section-eCJ7qNkaox"
+    ],
+    "columns": [
+      {
+        "name": "Event",
+        "computed": false
+      },
+      {
+        "name": "Synced",
+        "computed": false
+      },
+      {
+        "name": "Sync account",
+        "computed": false
+      },
+      {
+        "name": "Date",
+        "computed": false
+      },
+      {
+        "name": "End",
+        "computed": false
+      },
+      {
+        "name": "AttendeesDetailed",
+        "computed": false
+      },
+      {
+        "name": "Summary",
+        "computed": true
+      },
+      {
+        "name": "Description",
+        "computed": true
+      },
+      {
+        "name": "Location",
+        "computed": true
+      },
+      {
+        "name": "Map",
+        "computed": true
+      },
+      {
+        "name": "Time",
+        "computed": false
+      },
+      {
+        "name": "Start weekday",
+        "computed": true
+      },
+      {
+        "name": "Start year",
+        "computed": true
+      },
+      {
+        "name": "Start minute",
+        "computed": true
+      },
+      {
+        "name": "Start second",
+        "computed": true
+      },
+      {
+        "name": "Attendees detailed",
+        "computed": false
+      },
+      {
+        "name": "Guests can modify",
+        "computed": false
+      },
+      {
+        "name": "Recurrence",
+        "computed": false
+      },
+      {
+        "name": "Recurrence human readable",
+        "computed": false
+      },
+      {
+        "name": "Your response status",
+        "computed": false
+      },
+      {
+        "name": "Recurring event id",
+        "computed": false
+      },
+      {
+        "name": "Meeting link",
+        "computed": false
+      }
+    ],
+    "views": [
+      {
+        "name": "Club Meetings",
+        "layout": "calendar",
+        "hiddenColumns": 18,
+        "hasFilter": false
+      }
+    ],
+    "publication": "hold-private-review"
+  },
+  {
+    "source": "tables/grid-Bpu3ZwOCJ1",
+    "name": "Dem Clubs",
+    "kind": "Standard",
+    "sourceTable": null,
+    "expectedRows": 52,
+    "exportedRows": 52,
+    "sourcePages": [
+      "pages/section-qT07GsEl2S"
+    ],
+    "columns": [
+      {
+        "name": "Name",
+        "computed": false
+      },
+      {
+        "name": "Area",
+        "computed": false
+      },
+      {
+        "name": "Status",
+        "computed": false
+      },
+      {
+        "name": "Time Stamp",
+        "computed": false
+      },
+      {
+        "name": "Renewal",
+        "computed": false
+      },
+      {
+        "name": "Category",
+        "computed": false
+      },
+      {
+        "name": "Meeting Time",
+        "computed": false
+      },
+      {
+        "name": "Meeting Location",
+        "computed": false
+      },
+      {
+        "name": "Meeting Day",
+        "computed": false
+      },
+      {
+        "name": "President",
+        "computed": false
+      },
+      {
+        "name": "President Phone",
+        "computed": false
+      },
+      {
+        "name": "President Email",
+        "computed": false
+      },
+      {
+        "name": "Election of Officers",
+        "computed": false
+      },
+      {
+        "name": "Articles",
+        "computed": false
+      },
+      {
+        "name": "Associate Member",
+        "computed": false
+      },
+      {
+        "name": "Designee",
+        "computed": false
+      },
+      {
+        "name": "GO Team Liaison",
+        "computed": false
+      },
+      {
+        "name": "GO Team Phone",
+        "computed": false
+      },
+      {
+        "name": "GO Team Email",
+        "computed": false
+      },
+      {
+        "name": "Website",
+        "computed": false
+      },
+      {
+        "name": "Facebook",
+        "computed": false
+      },
+      {
+        "name": "Twitter",
+        "computed": false
+      },
+      {
+        "name": "Email",
+        "computed": false
+      },
+      {
+        "name": "Club Contact",
+        "computed": false
+      },
+      {
+        "name": "Club Phone",
+        "computed": false
+      },
+      {
+        "name": "Club Phone Public",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Updated",
+        "computed": false
+      },
+      {
+        "name": "Applicant",
+        "computed": false
+      },
+      {
+        "name": "Applicant Phone",
+        "computed": false
+      },
+      {
+        "name": "Applicant Email",
+        "computed": false
+      },
+      {
+        "name": "Applicant Role",
+        "computed": false
+      },
+      {
+        "name": "EIN",
+        "computed": false
+      },
+      {
+        "name": "FPPC",
+        "computed": false
+      },
+      {
+        "name": "Dues",
+        "computed": false
+      },
+      {
+        "name": "Roster",
+        "computed": false
+      },
+      {
+        "name": "Officers",
+        "computed": false
+      },
+      {
+        "name": "Postal Address",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Sent",
+        "computed": false
+      },
+      {
+        "name": "Bylaws",
+        "computed": false
+      },
+      {
+        "name": "Twitter Image",
+        "computed": false
+      },
+      {
+        "name": "Newsfeed",
+        "computed": false
+      },
+      {
+        "name": "Gender",
+        "computed": false
+      },
+      {
+        "name": "Map",
+        "computed": true
+      },
+      {
+        "name": "Adherence Rule",
+        "computed": false
+      },
+      {
+        "name": "FullText",
+        "computed": true
+      },
+      {
+        "name": "Zoom Link",
+        "computed": false
+      }
+    ],
+    "views": [
+      {
+        "name": "Dem Clubs",
+        "layout": "detail",
+        "hiddenColumns": 34,
+        "hasFilter": false
+      }
+    ],
+    "publication": "hold-private-review"
+  },
+  {
+    "source": "pages/section-MwwTOoc_tR/tables/table-1MicbJO0CI",
+    "name": "Academic Clubs",
+    "kind": "Standard",
+    "sourceTable": "tables/grid-Bpu3ZwOCJ1",
+    "expectedRows": 1,
+    "exportedRows": 1,
+    "sourcePages": [
+      "pages/section-MwwTOoc_tR"
+    ],
+    "columns": [
+      {
+        "name": "Name",
+        "computed": false
+      },
+      {
+        "name": "Area",
+        "computed": false
+      },
+      {
+        "name": "Status",
+        "computed": false
+      },
+      {
+        "name": "Time Stamp",
+        "computed": false
+      },
+      {
+        "name": "Renewal",
+        "computed": false
+      },
+      {
+        "name": "Category",
+        "computed": false
+      },
+      {
+        "name": "Meeting Time",
+        "computed": false
+      },
+      {
+        "name": "Meeting Location",
+        "computed": false
+      },
+      {
+        "name": "Meeting Day",
+        "computed": false
+      },
+      {
+        "name": "President",
+        "computed": false
+      },
+      {
+        "name": "President Phone",
+        "computed": false
+      },
+      {
+        "name": "President Email",
+        "computed": false
+      },
+      {
+        "name": "Election of Officers",
+        "computed": false
+      },
+      {
+        "name": "Articles",
+        "computed": false
+      },
+      {
+        "name": "Associate Member",
+        "computed": false
+      },
+      {
+        "name": "Designee",
+        "computed": false
+      },
+      {
+        "name": "GO Team Liaison",
+        "computed": false
+      },
+      {
+        "name": "GO Team Phone",
+        "computed": false
+      },
+      {
+        "name": "GO Team Email",
+        "computed": false
+      },
+      {
+        "name": "Website",
+        "computed": false
+      },
+      {
+        "name": "Facebook",
+        "computed": false
+      },
+      {
+        "name": "Twitter",
+        "computed": false
+      },
+      {
+        "name": "Email",
+        "computed": false
+      },
+      {
+        "name": "Club Contact",
+        "computed": false
+      },
+      {
+        "name": "Club Phone",
+        "computed": false
+      },
+      {
+        "name": "Club Phone Public",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Updated",
+        "computed": false
+      },
+      {
+        "name": "Applicant",
+        "computed": false
+      },
+      {
+        "name": "Applicant Phone",
+        "computed": false
+      },
+      {
+        "name": "Applicant Email",
+        "computed": false
+      },
+      {
+        "name": "Applicant Role",
+        "computed": false
+      },
+      {
+        "name": "EIN",
+        "computed": false
+      },
+      {
+        "name": "FPPC",
+        "computed": false
+      },
+      {
+        "name": "Dues",
+        "computed": false
+      },
+      {
+        "name": "Roster",
+        "computed": false
+      },
+      {
+        "name": "Officers",
+        "computed": false
+      },
+      {
+        "name": "Postal Address",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Sent",
+        "computed": false
+      },
+      {
+        "name": "Bylaws",
+        "computed": false
+      },
+      {
+        "name": "Twitter Image",
+        "computed": false
+      },
+      {
+        "name": "Newsfeed",
+        "computed": false
+      },
+      {
+        "name": "Gender",
+        "computed": false
+      },
+      {
+        "name": "Map",
+        "computed": true
+      },
+      {
+        "name": "Adherence Rule",
+        "computed": false
+      },
+      {
+        "name": "FullText",
+        "computed": true
+      },
+      {
+        "name": "Zoom Link",
+        "computed": false
+      }
+    ],
+    "views": [
+      {
+        "name": "Academic Clubs",
+        "layout": "detail",
+        "hiddenColumns": 32,
+        "hasFilter": true
+      }
+    ],
+    "publication": "hold-private-review"
+  },
+  {
+    "source": "pages/section-85ZTwn1fUE/tables/table-FwkpZN3BqQ",
+    "name": "Affinity Clubs",
+    "kind": "Standard",
+    "sourceTable": "tables/grid-Bpu3ZwOCJ1",
+    "expectedRows": 18,
+    "exportedRows": 18,
+    "sourcePages": [
+      "pages/section-85ZTwn1fUE"
+    ],
+    "columns": [
+      {
+        "name": "Name",
+        "computed": false
+      },
+      {
+        "name": "Area",
+        "computed": false
+      },
+      {
+        "name": "Status",
+        "computed": false
+      },
+      {
+        "name": "Time Stamp",
+        "computed": false
+      },
+      {
+        "name": "Renewal",
+        "computed": false
+      },
+      {
+        "name": "Category",
+        "computed": false
+      },
+      {
+        "name": "Meeting Time",
+        "computed": false
+      },
+      {
+        "name": "Meeting Location",
+        "computed": false
+      },
+      {
+        "name": "Meeting Day",
+        "computed": false
+      },
+      {
+        "name": "President",
+        "computed": false
+      },
+      {
+        "name": "President Phone",
+        "computed": false
+      },
+      {
+        "name": "President Email",
+        "computed": false
+      },
+      {
+        "name": "Election of Officers",
+        "computed": false
+      },
+      {
+        "name": "Articles",
+        "computed": false
+      },
+      {
+        "name": "Associate Member",
+        "computed": false
+      },
+      {
+        "name": "Designee",
+        "computed": false
+      },
+      {
+        "name": "GO Team Liaison",
+        "computed": false
+      },
+      {
+        "name": "GO Team Phone",
+        "computed": false
+      },
+      {
+        "name": "GO Team Email",
+        "computed": false
+      },
+      {
+        "name": "Website",
+        "computed": false
+      },
+      {
+        "name": "Facebook",
+        "computed": false
+      },
+      {
+        "name": "Twitter",
+        "computed": false
+      },
+      {
+        "name": "Email",
+        "computed": false
+      },
+      {
+        "name": "Club Contact",
+        "computed": false
+      },
+      {
+        "name": "Club Phone",
+        "computed": false
+      },
+      {
+        "name": "Club Phone Public",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Updated",
+        "computed": false
+      },
+      {
+        "name": "Applicant",
+        "computed": false
+      },
+      {
+        "name": "Applicant Phone",
+        "computed": false
+      },
+      {
+        "name": "Applicant Email",
+        "computed": false
+      },
+      {
+        "name": "Applicant Role",
+        "computed": false
+      },
+      {
+        "name": "EIN",
+        "computed": false
+      },
+      {
+        "name": "FPPC",
+        "computed": false
+      },
+      {
+        "name": "Dues",
+        "computed": false
+      },
+      {
+        "name": "Roster",
+        "computed": false
+      },
+      {
+        "name": "Officers",
+        "computed": false
+      },
+      {
+        "name": "Postal Address",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Sent",
+        "computed": false
+      },
+      {
+        "name": "Bylaws",
+        "computed": false
+      },
+      {
+        "name": "Twitter Image",
+        "computed": false
+      },
+      {
+        "name": "Newsfeed",
+        "computed": false
+      },
+      {
+        "name": "Gender",
+        "computed": false
+      },
+      {
+        "name": "Map",
+        "computed": true
+      },
+      {
+        "name": "Adherence Rule",
+        "computed": false
+      },
+      {
+        "name": "FullText",
+        "computed": true
+      },
+      {
+        "name": "Zoom Link",
+        "computed": false
+      }
+    ],
+    "views": [
+      {
+        "name": "Affinity Clubs",
+        "layout": "detail",
+        "hiddenColumns": 32,
+        "hasFilter": true
+      }
+    ],
+    "publication": "hold-private-review"
+  },
+  {
+    "source": "pages/section-kHdFG67TUa/tables/table-Nul5VJymNA",
+    "name": "North Area Clubs",
+    "kind": "Standard",
+    "sourceTable": "tables/grid-Bpu3ZwOCJ1",
+    "expectedRows": 20,
+    "exportedRows": 20,
+    "sourcePages": [
+      "pages/section-kHdFG67TUa"
+    ],
+    "columns": [
+      {
+        "name": "Name",
+        "computed": false
+      },
+      {
+        "name": "Area",
+        "computed": false
+      },
+      {
+        "name": "Status",
+        "computed": false
+      },
+      {
+        "name": "Time Stamp",
+        "computed": false
+      },
+      {
+        "name": "Renewal",
+        "computed": false
+      },
+      {
+        "name": "Category",
+        "computed": false
+      },
+      {
+        "name": "Meeting Time",
+        "computed": false
+      },
+      {
+        "name": "Meeting Location",
+        "computed": false
+      },
+      {
+        "name": "Meeting Day",
+        "computed": false
+      },
+      {
+        "name": "President",
+        "computed": false
+      },
+      {
+        "name": "President Phone",
+        "computed": false
+      },
+      {
+        "name": "President Email",
+        "computed": false
+      },
+      {
+        "name": "Election of Officers",
+        "computed": false
+      },
+      {
+        "name": "Articles",
+        "computed": false
+      },
+      {
+        "name": "Associate Member",
+        "computed": false
+      },
+      {
+        "name": "Designee",
+        "computed": false
+      },
+      {
+        "name": "GO Team Liaison",
+        "computed": false
+      },
+      {
+        "name": "GO Team Phone",
+        "computed": false
+      },
+      {
+        "name": "GO Team Email",
+        "computed": false
+      },
+      {
+        "name": "Website",
+        "computed": false
+      },
+      {
+        "name": "Facebook",
+        "computed": false
+      },
+      {
+        "name": "Twitter",
+        "computed": false
+      },
+      {
+        "name": "Email",
+        "computed": false
+      },
+      {
+        "name": "Club Contact",
+        "computed": false
+      },
+      {
+        "name": "Club Phone",
+        "computed": false
+      },
+      {
+        "name": "Club Phone Public",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Updated",
+        "computed": false
+      },
+      {
+        "name": "Applicant",
+        "computed": false
+      },
+      {
+        "name": "Applicant Phone",
+        "computed": false
+      },
+      {
+        "name": "Applicant Email",
+        "computed": false
+      },
+      {
+        "name": "Applicant Role",
+        "computed": false
+      },
+      {
+        "name": "EIN",
+        "computed": false
+      },
+      {
+        "name": "FPPC",
+        "computed": false
+      },
+      {
+        "name": "Dues",
+        "computed": false
+      },
+      {
+        "name": "Roster",
+        "computed": false
+      },
+      {
+        "name": "Officers",
+        "computed": false
+      },
+      {
+        "name": "Postal Address",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Sent",
+        "computed": false
+      },
+      {
+        "name": "Bylaws",
+        "computed": false
+      },
+      {
+        "name": "Twitter Image",
+        "computed": false
+      },
+      {
+        "name": "Newsfeed",
+        "computed": false
+      },
+      {
+        "name": "Gender",
+        "computed": false
+      },
+      {
+        "name": "Map",
+        "computed": true
+      },
+      {
+        "name": "Adherence Rule",
+        "computed": false
+      },
+      {
+        "name": "FullText",
+        "computed": true
+      },
+      {
+        "name": "Zoom Link",
+        "computed": false
+      }
+    ],
+    "views": [
+      {
+        "name": "North Area Clubs",
+        "layout": "detail",
+        "hiddenColumns": 32,
+        "hasFilter": true
+      }
+    ],
+    "publication": "hold-private-review"
+  },
+  {
+    "source": "pages/section-giZDaKqBg9/tables/table-N_-cXa9q0W",
+    "name": "East Area Clubs",
+    "kind": "Standard",
+    "sourceTable": "tables/grid-Bpu3ZwOCJ1",
+    "expectedRows": 3,
+    "exportedRows": 3,
+    "sourcePages": [
+      "pages/section-giZDaKqBg9"
+    ],
+    "columns": [
+      {
+        "name": "Name",
+        "computed": false
+      },
+      {
+        "name": "Area",
+        "computed": false
+      },
+      {
+        "name": "Status",
+        "computed": false
+      },
+      {
+        "name": "Time Stamp",
+        "computed": false
+      },
+      {
+        "name": "Renewal",
+        "computed": false
+      },
+      {
+        "name": "Category",
+        "computed": false
+      },
+      {
+        "name": "Meeting Time",
+        "computed": false
+      },
+      {
+        "name": "Meeting Location",
+        "computed": false
+      },
+      {
+        "name": "Meeting Day",
+        "computed": false
+      },
+      {
+        "name": "President",
+        "computed": false
+      },
+      {
+        "name": "President Phone",
+        "computed": false
+      },
+      {
+        "name": "President Email",
+        "computed": false
+      },
+      {
+        "name": "Election of Officers",
+        "computed": false
+      },
+      {
+        "name": "Articles",
+        "computed": false
+      },
+      {
+        "name": "Associate Member",
+        "computed": false
+      },
+      {
+        "name": "Designee",
+        "computed": false
+      },
+      {
+        "name": "GO Team Liaison",
+        "computed": false
+      },
+      {
+        "name": "GO Team Phone",
+        "computed": false
+      },
+      {
+        "name": "GO Team Email",
+        "computed": false
+      },
+      {
+        "name": "Website",
+        "computed": false
+      },
+      {
+        "name": "Facebook",
+        "computed": false
+      },
+      {
+        "name": "Twitter",
+        "computed": false
+      },
+      {
+        "name": "Email",
+        "computed": false
+      },
+      {
+        "name": "Club Contact",
+        "computed": false
+      },
+      {
+        "name": "Club Phone",
+        "computed": false
+      },
+      {
+        "name": "Club Phone Public",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Updated",
+        "computed": false
+      },
+      {
+        "name": "Applicant",
+        "computed": false
+      },
+      {
+        "name": "Applicant Phone",
+        "computed": false
+      },
+      {
+        "name": "Applicant Email",
+        "computed": false
+      },
+      {
+        "name": "Applicant Role",
+        "computed": false
+      },
+      {
+        "name": "EIN",
+        "computed": false
+      },
+      {
+        "name": "FPPC",
+        "computed": false
+      },
+      {
+        "name": "Dues",
+        "computed": false
+      },
+      {
+        "name": "Roster",
+        "computed": false
+      },
+      {
+        "name": "Officers",
+        "computed": false
+      },
+      {
+        "name": "Postal Address",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Sent",
+        "computed": false
+      },
+      {
+        "name": "Bylaws",
+        "computed": false
+      },
+      {
+        "name": "Twitter Image",
+        "computed": false
+      },
+      {
+        "name": "Newsfeed",
+        "computed": false
+      },
+      {
+        "name": "Gender",
+        "computed": false
+      },
+      {
+        "name": "Map",
+        "computed": true
+      },
+      {
+        "name": "Adherence Rule",
+        "computed": false
+      },
+      {
+        "name": "FullText",
+        "computed": true
+      },
+      {
+        "name": "Zoom Link",
+        "computed": false
+      }
+    ],
+    "views": [
+      {
+        "name": "East Area Clubs",
+        "layout": "detail",
+        "hiddenColumns": 32,
+        "hasFilter": true
+      }
+    ],
+    "publication": "hold-private-review"
+  },
+  {
+    "source": "pages/section-yYp5GP5oAv/tables/table-dDCEJNMn8o",
+    "name": "South Area Clubs",
+    "kind": "Standard",
+    "sourceTable": "tables/grid-Bpu3ZwOCJ1",
+    "expectedRows": 8,
+    "exportedRows": 8,
+    "sourcePages": [
+      "pages/section-yYp5GP5oAv"
+    ],
+    "columns": [
+      {
+        "name": "Name",
+        "computed": false
+      },
+      {
+        "name": "Area",
+        "computed": false
+      },
+      {
+        "name": "Status",
+        "computed": false
+      },
+      {
+        "name": "Time Stamp",
+        "computed": false
+      },
+      {
+        "name": "Renewal",
+        "computed": false
+      },
+      {
+        "name": "Category",
+        "computed": false
+      },
+      {
+        "name": "Meeting Time",
+        "computed": false
+      },
+      {
+        "name": "Meeting Location",
+        "computed": false
+      },
+      {
+        "name": "Meeting Day",
+        "computed": false
+      },
+      {
+        "name": "President",
+        "computed": false
+      },
+      {
+        "name": "President Phone",
+        "computed": false
+      },
+      {
+        "name": "President Email",
+        "computed": false
+      },
+      {
+        "name": "Election of Officers",
+        "computed": false
+      },
+      {
+        "name": "Articles",
+        "computed": false
+      },
+      {
+        "name": "Associate Member",
+        "computed": false
+      },
+      {
+        "name": "Designee",
+        "computed": false
+      },
+      {
+        "name": "GO Team Liaison",
+        "computed": false
+      },
+      {
+        "name": "GO Team Phone",
+        "computed": false
+      },
+      {
+        "name": "GO Team Email",
+        "computed": false
+      },
+      {
+        "name": "Website",
+        "computed": false
+      },
+      {
+        "name": "Facebook",
+        "computed": false
+      },
+      {
+        "name": "Twitter",
+        "computed": false
+      },
+      {
+        "name": "Email",
+        "computed": false
+      },
+      {
+        "name": "Club Contact",
+        "computed": false
+      },
+      {
+        "name": "Club Phone",
+        "computed": false
+      },
+      {
+        "name": "Club Phone Public",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Updated",
+        "computed": false
+      },
+      {
+        "name": "Applicant",
+        "computed": false
+      },
+      {
+        "name": "Applicant Phone",
+        "computed": false
+      },
+      {
+        "name": "Applicant Email",
+        "computed": false
+      },
+      {
+        "name": "Applicant Role",
+        "computed": false
+      },
+      {
+        "name": "EIN",
+        "computed": false
+      },
+      {
+        "name": "FPPC",
+        "computed": false
+      },
+      {
+        "name": "Dues",
+        "computed": false
+      },
+      {
+        "name": "Roster",
+        "computed": false
+      },
+      {
+        "name": "Officers",
+        "computed": false
+      },
+      {
+        "name": "Postal Address",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Sent",
+        "computed": false
+      },
+      {
+        "name": "Bylaws",
+        "computed": false
+      },
+      {
+        "name": "Twitter Image",
+        "computed": false
+      },
+      {
+        "name": "Newsfeed",
+        "computed": false
+      },
+      {
+        "name": "Gender",
+        "computed": false
+      },
+      {
+        "name": "Map",
+        "computed": true
+      },
+      {
+        "name": "Adherence Rule",
+        "computed": false
+      },
+      {
+        "name": "FullText",
+        "computed": true
+      },
+      {
+        "name": "Zoom Link",
+        "computed": false
+      }
+    ],
+    "views": [
+      {
+        "name": "South Area Clubs",
+        "layout": "detail",
+        "hiddenColumns": 32,
+        "hasFilter": true
+      }
+    ],
+    "publication": "hold-private-review"
+  },
+  {
+    "source": "pages/section-60jXsEty2D/tables/table-EFVNbV9nxN",
+    "name": "Metro West Area Clubs",
+    "kind": "Standard",
+    "sourceTable": "tables/grid-Bpu3ZwOCJ1",
+    "expectedRows": 21,
+    "exportedRows": 21,
+    "sourcePages": [
+      "pages/section-60jXsEty2D"
+    ],
+    "columns": [
+      {
+        "name": "Name",
+        "computed": false
+      },
+      {
+        "name": "Area",
+        "computed": false
+      },
+      {
+        "name": "Status",
+        "computed": false
+      },
+      {
+        "name": "Time Stamp",
+        "computed": false
+      },
+      {
+        "name": "Renewal",
+        "computed": false
+      },
+      {
+        "name": "Category",
+        "computed": false
+      },
+      {
+        "name": "Meeting Time",
+        "computed": false
+      },
+      {
+        "name": "Meeting Location",
+        "computed": false
+      },
+      {
+        "name": "Meeting Day",
+        "computed": false
+      },
+      {
+        "name": "President",
+        "computed": false
+      },
+      {
+        "name": "President Phone",
+        "computed": false
+      },
+      {
+        "name": "President Email",
+        "computed": false
+      },
+      {
+        "name": "Election of Officers",
+        "computed": false
+      },
+      {
+        "name": "Articles",
+        "computed": false
+      },
+      {
+        "name": "Associate Member",
+        "computed": false
+      },
+      {
+        "name": "Designee",
+        "computed": false
+      },
+      {
+        "name": "GO Team Liaison",
+        "computed": false
+      },
+      {
+        "name": "GO Team Phone",
+        "computed": false
+      },
+      {
+        "name": "GO Team Email",
+        "computed": false
+      },
+      {
+        "name": "Website",
+        "computed": false
+      },
+      {
+        "name": "Facebook",
+        "computed": false
+      },
+      {
+        "name": "Twitter",
+        "computed": false
+      },
+      {
+        "name": "Email",
+        "computed": false
+      },
+      {
+        "name": "Club Contact",
+        "computed": false
+      },
+      {
+        "name": "Club Phone",
+        "computed": false
+      },
+      {
+        "name": "Club Phone Public",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Updated",
+        "computed": false
+      },
+      {
+        "name": "Applicant",
+        "computed": false
+      },
+      {
+        "name": "Applicant Phone",
+        "computed": false
+      },
+      {
+        "name": "Applicant Email",
+        "computed": false
+      },
+      {
+        "name": "Applicant Role",
+        "computed": false
+      },
+      {
+        "name": "EIN",
+        "computed": false
+      },
+      {
+        "name": "FPPC",
+        "computed": false
+      },
+      {
+        "name": "Dues",
+        "computed": false
+      },
+      {
+        "name": "Roster",
+        "computed": false
+      },
+      {
+        "name": "Officers",
+        "computed": false
+      },
+      {
+        "name": "Postal Address",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Sent",
+        "computed": false
+      },
+      {
+        "name": "Bylaws",
+        "computed": false
+      },
+      {
+        "name": "Twitter Image",
+        "computed": false
+      },
+      {
+        "name": "Newsfeed",
+        "computed": false
+      },
+      {
+        "name": "Gender",
+        "computed": false
+      },
+      {
+        "name": "Map",
+        "computed": true
+      },
+      {
+        "name": "Adherence Rule",
+        "computed": false
+      },
+      {
+        "name": "FullText",
+        "computed": true
+      },
+      {
+        "name": "Zoom Link",
+        "computed": false
+      }
+    ],
+    "views": [
+      {
+        "name": "Metro West Area Clubs",
+        "layout": "detail",
+        "hiddenColumns": 32,
+        "hasFilter": true
+      }
+    ],
+    "publication": "hold-private-review"
+  },
+  {
+    "source": "tables/grid-H4iSZHa4oY",
+    "name": "News from clubs",
+    "kind": "Standard",
+    "sourceTable": null,
+    "expectedRows": 244,
+    "exportedRows": 244,
+    "sourcePages": [
+      "pages/section-HQzhVs9QIk"
+    ],
+    "columns": [
+      {
+        "name": "Title",
+        "computed": false
+      },
+      {
+        "name": "Link",
+        "computed": false
+      },
+      {
+        "name": "Date",
+        "computed": false
+      },
+      {
+        "name": "Content",
+        "computed": false
+      },
+      {
+        "name": "Image",
+        "computed": false
+      },
+      {
+        "name": "Description",
+        "computed": false
+      }
+    ],
+    "views": [
+      {
+        "name": "News from clubs",
+        "layout": "detail",
+        "hiddenColumns": 0,
+        "hasFilter": false
+      }
+    ],
+    "publication": "hold-private-review"
+  },
+  {
+    "source": "tables/grid-6_MgaGlZiQ",
+    "name": "Clubs Contact Details",
+    "kind": "Standard",
+    "sourceTable": null,
+    "expectedRows": 54,
+    "exportedRows": 54,
+    "sourcePages": [
+      "pages/section-_lkmq9DK5L"
+    ],
+    "columns": [
+      {
+        "name": "Club",
+        "computed": false
+      },
+      {
+        "name": "President",
+        "computed": false
+      },
+      {
+        "name": "Phone",
+        "computed": false
+      },
+      {
+        "name": "Zoom",
+        "computed": false
+      },
+      {
+        "name": "Email",
+        "computed": false
+      },
+      {
+        "name": "Website",
+        "computed": false
+      },
+      {
+        "name": "Meeting Day",
+        "computed": false
+      },
+      {
+        "name": "Meeting Time",
+        "computed": false
+      },
+      {
+        "name": "Photo",
+        "computed": false
+      },
+      {
+        "name": "Area",
+        "computed": false
+      },
+      {
+        "name": "Postal Address",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Text",
+        "computed": false
+      },
+      {
+        "name": "Bylaws",
+        "computed": false
+      },
+      {
+        "name": "Zoom status",
+        "computed": false
+      },
+      {
+        "name": "Affinity Club",
+        "computed": false
+      }
+    ],
+    "views": [
+      {
+        "name": "Clubs Contact Details",
+        "layout": "detail",
+        "hiddenColumns": 2,
+        "hasFilter": false
+      }
+    ],
+    "publication": "hold-private-review"
+  },
+  {
+    "source": "pages/section-uCE5w6oR5D/tables/table-V0bCzbnDyX",
+    "name": "View of Council of Clubs Meetings",
+    "kind": "Standard",
+    "sourceTable": "tables/grid-RVHnpINBv6",
+    "expectedRows": 19,
+    "exportedRows": 19,
+    "sourcePages": [
+      "pages/section-uCE5w6oR5D"
+    ],
+    "columns": [
+      {
+        "name": "Name",
+        "computed": false
+      },
+      {
+        "name": "Eventbrite Link",
+        "computed": false
+      },
+      {
+        "name": "Description",
+        "computed": false
+      },
+      {
+        "name": "Date & Time",
+        "computed": false
+      },
+      {
+        "name": "Location",
+        "computed": false
+      },
+      {
+        "name": "Map",
+        "computed": true
+      },
+      {
+        "name": "Year",
+        "computed": true
+      }
+    ],
+    "views": [
+      {
+        "name": "View of Council of Clubs Meetings",
+        "layout": "default grid",
+        "hiddenColumns": 0,
+        "hasFilter": false
+      }
+    ],
+    "publication": "hold-private-review"
+  },
+  {
+    "source": "pages/section-VtSb4A5afL/tables/table-F8ZVaTi8ho",
+    "name": "View of Dem Clubs 2",
+    "kind": "Standard",
+    "sourceTable": "tables/grid-Bpu3ZwOCJ1",
+    "expectedRows": 52,
+    "exportedRows": 52,
+    "sourcePages": [
+      "pages/section-VtSb4A5afL"
+    ],
+    "columns": [
+      {
+        "name": "Name",
+        "computed": false
+      },
+      {
+        "name": "Area",
+        "computed": false
+      },
+      {
+        "name": "Status",
+        "computed": false
+      },
+      {
+        "name": "Time Stamp",
+        "computed": false
+      },
+      {
+        "name": "Renewal",
+        "computed": false
+      },
+      {
+        "name": "Category",
+        "computed": false
+      },
+      {
+        "name": "Meeting Time",
+        "computed": false
+      },
+      {
+        "name": "Meeting Location",
+        "computed": false
+      },
+      {
+        "name": "Meeting Day",
+        "computed": false
+      },
+      {
+        "name": "President",
+        "computed": false
+      },
+      {
+        "name": "President Phone",
+        "computed": false
+      },
+      {
+        "name": "President Email",
+        "computed": false
+      },
+      {
+        "name": "Election of Officers",
+        "computed": false
+      },
+      {
+        "name": "Articles",
+        "computed": false
+      },
+      {
+        "name": "Associate Member",
+        "computed": false
+      },
+      {
+        "name": "Designee",
+        "computed": false
+      },
+      {
+        "name": "GO Team Liaison",
+        "computed": false
+      },
+      {
+        "name": "GO Team Phone",
+        "computed": false
+      },
+      {
+        "name": "GO Team Email",
+        "computed": false
+      },
+      {
+        "name": "Website",
+        "computed": false
+      },
+      {
+        "name": "Facebook",
+        "computed": false
+      },
+      {
+        "name": "Twitter",
+        "computed": false
+      },
+      {
+        "name": "Email",
+        "computed": false
+      },
+      {
+        "name": "Club Contact",
+        "computed": false
+      },
+      {
+        "name": "Club Phone",
+        "computed": false
+      },
+      {
+        "name": "Club Phone Public",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Updated",
+        "computed": false
+      },
+      {
+        "name": "Applicant",
+        "computed": false
+      },
+      {
+        "name": "Applicant Phone",
+        "computed": false
+      },
+      {
+        "name": "Applicant Email",
+        "computed": false
+      },
+      {
+        "name": "Applicant Role",
+        "computed": false
+      },
+      {
+        "name": "EIN",
+        "computed": false
+      },
+      {
+        "name": "FPPC",
+        "computed": false
+      },
+      {
+        "name": "Dues",
+        "computed": false
+      },
+      {
+        "name": "Roster",
+        "computed": false
+      },
+      {
+        "name": "Officers",
+        "computed": false
+      },
+      {
+        "name": "Postal Address",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Sent",
+        "computed": false
+      },
+      {
+        "name": "Bylaws",
+        "computed": false
+      },
+      {
+        "name": "Twitter Image",
+        "computed": false
+      },
+      {
+        "name": "Newsfeed",
+        "computed": false
+      },
+      {
+        "name": "Gender",
+        "computed": false
+      },
+      {
+        "name": "Map",
+        "computed": true
+      },
+      {
+        "name": "Adherence Rule",
+        "computed": false
+      },
+      {
+        "name": "FullText",
+        "computed": true
+      },
+      {
+        "name": "Zoom Link",
+        "computed": false
+      }
+    ],
+    "views": [
+      {
+        "name": "View of Dem Clubs 2",
+        "layout": "default grid",
+        "hiddenColumns": 39,
+        "hasFilter": false
+      }
+    ],
+    "publication": "hold-private-review"
+  },
+  {
+    "source": "pages/section-WO0BmXhj31/tables/table-QJPl6413Z6",
+    "name": "Geographic Clubs",
+    "kind": "Standard",
+    "sourceTable": "tables/grid-Bpu3ZwOCJ1",
+    "expectedRows": 30,
+    "exportedRows": 30,
+    "sourcePages": [
+      "pages/section-WO0BmXhj31"
+    ],
+    "columns": [
+      {
+        "name": "Name",
+        "computed": false
+      },
+      {
+        "name": "Area",
+        "computed": false
+      },
+      {
+        "name": "Status",
+        "computed": false
+      },
+      {
+        "name": "Time Stamp",
+        "computed": false
+      },
+      {
+        "name": "Renewal",
+        "computed": false
+      },
+      {
+        "name": "Category",
+        "computed": false
+      },
+      {
+        "name": "Meeting Time",
+        "computed": false
+      },
+      {
+        "name": "Meeting Location",
+        "computed": false
+      },
+      {
+        "name": "Meeting Day",
+        "computed": false
+      },
+      {
+        "name": "President",
+        "computed": false
+      },
+      {
+        "name": "President Phone",
+        "computed": false
+      },
+      {
+        "name": "President Email",
+        "computed": false
+      },
+      {
+        "name": "Election of Officers",
+        "computed": false
+      },
+      {
+        "name": "Articles",
+        "computed": false
+      },
+      {
+        "name": "Associate Member",
+        "computed": false
+      },
+      {
+        "name": "Designee",
+        "computed": false
+      },
+      {
+        "name": "GO Team Liaison",
+        "computed": false
+      },
+      {
+        "name": "GO Team Phone",
+        "computed": false
+      },
+      {
+        "name": "GO Team Email",
+        "computed": false
+      },
+      {
+        "name": "Website",
+        "computed": false
+      },
+      {
+        "name": "Facebook",
+        "computed": false
+      },
+      {
+        "name": "Twitter",
+        "computed": false
+      },
+      {
+        "name": "Email",
+        "computed": false
+      },
+      {
+        "name": "Club Contact",
+        "computed": false
+      },
+      {
+        "name": "Club Phone",
+        "computed": false
+      },
+      {
+        "name": "Club Phone Public",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Updated",
+        "computed": false
+      },
+      {
+        "name": "Applicant",
+        "computed": false
+      },
+      {
+        "name": "Applicant Phone",
+        "computed": false
+      },
+      {
+        "name": "Applicant Email",
+        "computed": false
+      },
+      {
+        "name": "Applicant Role",
+        "computed": false
+      },
+      {
+        "name": "EIN",
+        "computed": false
+      },
+      {
+        "name": "FPPC",
+        "computed": false
+      },
+      {
+        "name": "Dues",
+        "computed": false
+      },
+      {
+        "name": "Roster",
+        "computed": false
+      },
+      {
+        "name": "Officers",
+        "computed": false
+      },
+      {
+        "name": "Postal Address",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Sent",
+        "computed": false
+      },
+      {
+        "name": "Bylaws",
+        "computed": false
+      },
+      {
+        "name": "Twitter Image",
+        "computed": false
+      },
+      {
+        "name": "Newsfeed",
+        "computed": false
+      },
+      {
+        "name": "Gender",
+        "computed": false
+      },
+      {
+        "name": "Map",
+        "computed": true
+      },
+      {
+        "name": "Adherence Rule",
+        "computed": false
+      },
+      {
+        "name": "FullText",
+        "computed": true
+      },
+      {
+        "name": "Zoom Link",
+        "computed": false
+      }
+    ],
+    "views": [
+      {
+        "name": "Geographic Clubs",
+        "layout": "detail",
+        "hiddenColumns": 31,
+        "hasFilter": true
+      }
+    ],
+    "publication": "hold-private-review"
+  },
+  {
+    "source": "tables/grid-RVHnpINBv6",
+    "name": "Meetings",
+    "kind": "Standard",
+    "sourceTable": null,
+    "expectedRows": 19,
+    "exportedRows": 19,
+    "sourcePages": [
+      "pages/section-_H4UIY0U0D"
+    ],
+    "columns": [
+      {
+        "name": "Name",
+        "computed": false
+      },
+      {
+        "name": "Eventbrite Link",
+        "computed": false
+      },
+      {
+        "name": "Description",
+        "computed": false
+      },
+      {
+        "name": "Date & Time",
+        "computed": false
+      },
+      {
+        "name": "Location",
+        "computed": false
+      },
+      {
+        "name": "Map",
+        "computed": true
+      },
+      {
+        "name": "Year",
+        "computed": true
+      }
+    ],
+    "views": [
+      {
+        "name": "Meetings",
+        "layout": "detail",
+        "hiddenColumns": 1,
+        "hasFilter": false
+      }
+    ],
+    "publication": "hold-private-review"
+  },
+  {
+    "source": "tables/grid-sync-1059-File",
+    "name": "Files",
+    "kind": "Sync",
+    "sourceTable": null,
+    "expectedRows": 0,
+    "exportedRows": 0,
+    "sourcePages": [
+      "pages/section-xNX2M9QtHG"
+    ],
+    "columns": [
+      {
+        "name": "File",
+        "computed": false
+      },
+      {
+        "name": "Synced",
+        "computed": false
+      },
+      {
+        "name": "Sync account",
+        "computed": false
+      },
+      {
+        "name": "Name",
+        "computed": false
+      },
+      {
+        "name": "Url",
+        "computed": false
+      },
+      {
+        "name": "Thumbnail",
+        "computed": false
+      },
+      {
+        "name": "Created",
+        "computed": false
+      },
+      {
+        "name": "File Type",
+        "computed": false
+      },
+      {
+        "name": "Type",
+        "computed": false
+      },
+      {
+        "name": "Created time",
+        "computed": false
+      },
+      {
+        "name": "Modified time",
+        "computed": false
+      },
+      {
+        "name": "Permissions",
+        "computed": false
+      },
+      {
+        "name": "Has augmented permissions",
+        "computed": false
+      },
+      {
+        "name": "Inherited permissions disabled",
+        "computed": false
+      },
+      {
+        "name": "Content",
+        "computed": false
+      },
+      {
+        "name": "Drive",
+        "computed": false
+      }
+    ],
+    "views": [
+      {
+        "name": "Files",
+        "layout": "detail",
+        "hiddenColumns": 13,
+        "hasFilter": false
+      }
+    ],
+    "publication": "hold-private-review"
+  },
+  {
+    "source": "pages/section-zxDLZCMj73/tables/table-QO6Wn4nwqj",
+    "name": "View of Dem Clubs",
+    "kind": "Standard",
+    "sourceTable": "tables/grid-Bpu3ZwOCJ1",
+    "expectedRows": 52,
+    "exportedRows": 52,
+    "sourcePages": [
+      "pages/section-zxDLZCMj73"
+    ],
+    "columns": [
+      {
+        "name": "Name",
+        "computed": false
+      },
+      {
+        "name": "Area",
+        "computed": false
+      },
+      {
+        "name": "Status",
+        "computed": false
+      },
+      {
+        "name": "Time Stamp",
+        "computed": false
+      },
+      {
+        "name": "Renewal",
+        "computed": false
+      },
+      {
+        "name": "Category",
+        "computed": false
+      },
+      {
+        "name": "Meeting Time",
+        "computed": false
+      },
+      {
+        "name": "Meeting Location",
+        "computed": false
+      },
+      {
+        "name": "Meeting Day",
+        "computed": false
+      },
+      {
+        "name": "President",
+        "computed": false
+      },
+      {
+        "name": "President Phone",
+        "computed": false
+      },
+      {
+        "name": "President Email",
+        "computed": false
+      },
+      {
+        "name": "Election of Officers",
+        "computed": false
+      },
+      {
+        "name": "Articles",
+        "computed": false
+      },
+      {
+        "name": "Associate Member",
+        "computed": false
+      },
+      {
+        "name": "Designee",
+        "computed": false
+      },
+      {
+        "name": "GO Team Liaison",
+        "computed": false
+      },
+      {
+        "name": "GO Team Phone",
+        "computed": false
+      },
+      {
+        "name": "GO Team Email",
+        "computed": false
+      },
+      {
+        "name": "Website",
+        "computed": false
+      },
+      {
+        "name": "Facebook",
+        "computed": false
+      },
+      {
+        "name": "Twitter",
+        "computed": false
+      },
+      {
+        "name": "Email",
+        "computed": false
+      },
+      {
+        "name": "Club Contact",
+        "computed": false
+      },
+      {
+        "name": "Club Phone",
+        "computed": false
+      },
+      {
+        "name": "Club Phone Public",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Updated",
+        "computed": false
+      },
+      {
+        "name": "Applicant",
+        "computed": false
+      },
+      {
+        "name": "Applicant Phone",
+        "computed": false
+      },
+      {
+        "name": "Applicant Email",
+        "computed": false
+      },
+      {
+        "name": "Applicant Role",
+        "computed": false
+      },
+      {
+        "name": "EIN",
+        "computed": false
+      },
+      {
+        "name": "FPPC",
+        "computed": false
+      },
+      {
+        "name": "Dues",
+        "computed": false
+      },
+      {
+        "name": "Roster",
+        "computed": false
+      },
+      {
+        "name": "Officers",
+        "computed": false
+      },
+      {
+        "name": "Postal Address",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Sent",
+        "computed": false
+      },
+      {
+        "name": "Bylaws",
+        "computed": false
+      },
+      {
+        "name": "Twitter Image",
+        "computed": false
+      },
+      {
+        "name": "Newsfeed",
+        "computed": false
+      },
+      {
+        "name": "Gender",
+        "computed": false
+      },
+      {
+        "name": "Map",
+        "computed": true
+      },
+      {
+        "name": "Adherence Rule",
+        "computed": false
+      },
+      {
+        "name": "FullText",
+        "computed": true
+      },
+      {
+        "name": "Zoom Link",
+        "computed": false
+      }
+    ],
+    "views": [
+      {
+        "name": "View of Dem Clubs",
+        "layout": "default grid",
+        "hiddenColumns": 32,
+        "hasFilter": false
+      }
+    ],
+    "publication": "hold-private-review"
+  },
+  {
+    "source": "pages/section-bFrTr4KdFm/tables/table-YxE366t3Me",
+    "name": "Dem Clubs by Area",
+    "kind": "Standard",
+    "sourceTable": "tables/grid-Bpu3ZwOCJ1",
+    "expectedRows": 52,
+    "exportedRows": 52,
+    "sourcePages": [
+      "pages/section-bFrTr4KdFm"
+    ],
+    "columns": [
+      {
+        "name": "Name",
+        "computed": false
+      },
+      {
+        "name": "Area",
+        "computed": false
+      },
+      {
+        "name": "Status",
+        "computed": false
+      },
+      {
+        "name": "Time Stamp",
+        "computed": false
+      },
+      {
+        "name": "Renewal",
+        "computed": false
+      },
+      {
+        "name": "Category",
+        "computed": false
+      },
+      {
+        "name": "Meeting Time",
+        "computed": false
+      },
+      {
+        "name": "Meeting Location",
+        "computed": false
+      },
+      {
+        "name": "Meeting Day",
+        "computed": false
+      },
+      {
+        "name": "President",
+        "computed": false
+      },
+      {
+        "name": "President Phone",
+        "computed": false
+      },
+      {
+        "name": "President Email",
+        "computed": false
+      },
+      {
+        "name": "Election of Officers",
+        "computed": false
+      },
+      {
+        "name": "Articles",
+        "computed": false
+      },
+      {
+        "name": "Associate Member",
+        "computed": false
+      },
+      {
+        "name": "Designee",
+        "computed": false
+      },
+      {
+        "name": "GO Team Liaison",
+        "computed": false
+      },
+      {
+        "name": "GO Team Phone",
+        "computed": false
+      },
+      {
+        "name": "GO Team Email",
+        "computed": false
+      },
+      {
+        "name": "Website",
+        "computed": false
+      },
+      {
+        "name": "Facebook",
+        "computed": false
+      },
+      {
+        "name": "Twitter",
+        "computed": false
+      },
+      {
+        "name": "Email",
+        "computed": false
+      },
+      {
+        "name": "Club Contact",
+        "computed": false
+      },
+      {
+        "name": "Club Phone",
+        "computed": false
+      },
+      {
+        "name": "Club Phone Public",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Updated",
+        "computed": false
+      },
+      {
+        "name": "Applicant",
+        "computed": false
+      },
+      {
+        "name": "Applicant Phone",
+        "computed": false
+      },
+      {
+        "name": "Applicant Email",
+        "computed": false
+      },
+      {
+        "name": "Applicant Role",
+        "computed": false
+      },
+      {
+        "name": "EIN",
+        "computed": false
+      },
+      {
+        "name": "FPPC",
+        "computed": false
+      },
+      {
+        "name": "Dues",
+        "computed": false
+      },
+      {
+        "name": "Roster",
+        "computed": false
+      },
+      {
+        "name": "Officers",
+        "computed": false
+      },
+      {
+        "name": "Postal Address",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Sent",
+        "computed": false
+      },
+      {
+        "name": "Bylaws",
+        "computed": false
+      },
+      {
+        "name": "Twitter Image",
+        "computed": false
+      },
+      {
+        "name": "Newsfeed",
+        "computed": false
+      },
+      {
+        "name": "Gender",
+        "computed": false
+      },
+      {
+        "name": "Map",
+        "computed": true
+      },
+      {
+        "name": "Adherence Rule",
+        "computed": false
+      },
+      {
+        "name": "FullText",
+        "computed": true
+      },
+      {
+        "name": "Zoom Link",
+        "computed": false
+      }
+    ],
+    "views": [
+      {
+        "name": "Dem Clubs by Area",
+        "layout": "bar chart",
+        "hiddenColumns": 41,
+        "hasFilter": false
+      }
+    ],
+    "publication": "hold-private-review"
+  },
+  {
+    "source": "pages/section-DRkgPpwtxc/tables/table-6Oe6GnTXuK",
+    "name": "Gender of President",
+    "kind": "Standard",
+    "sourceTable": "tables/grid-Bpu3ZwOCJ1",
+    "expectedRows": 52,
+    "exportedRows": 52,
+    "sourcePages": [
+      "pages/section-DRkgPpwtxc"
+    ],
+    "columns": [
+      {
+        "name": "Name",
+        "computed": false
+      },
+      {
+        "name": "Area",
+        "computed": false
+      },
+      {
+        "name": "Status",
+        "computed": false
+      },
+      {
+        "name": "Time Stamp",
+        "computed": false
+      },
+      {
+        "name": "Renewal",
+        "computed": false
+      },
+      {
+        "name": "Category",
+        "computed": false
+      },
+      {
+        "name": "Meeting Time",
+        "computed": false
+      },
+      {
+        "name": "Meeting Location",
+        "computed": false
+      },
+      {
+        "name": "Meeting Day",
+        "computed": false
+      },
+      {
+        "name": "President",
+        "computed": false
+      },
+      {
+        "name": "President Phone",
+        "computed": false
+      },
+      {
+        "name": "President Email",
+        "computed": false
+      },
+      {
+        "name": "Election of Officers",
+        "computed": false
+      },
+      {
+        "name": "Articles",
+        "computed": false
+      },
+      {
+        "name": "Associate Member",
+        "computed": false
+      },
+      {
+        "name": "Designee",
+        "computed": false
+      },
+      {
+        "name": "GO Team Liaison",
+        "computed": false
+      },
+      {
+        "name": "GO Team Phone",
+        "computed": false
+      },
+      {
+        "name": "GO Team Email",
+        "computed": false
+      },
+      {
+        "name": "Website",
+        "computed": false
+      },
+      {
+        "name": "Facebook",
+        "computed": false
+      },
+      {
+        "name": "Twitter",
+        "computed": false
+      },
+      {
+        "name": "Email",
+        "computed": false
+      },
+      {
+        "name": "Club Contact",
+        "computed": false
+      },
+      {
+        "name": "Club Phone",
+        "computed": false
+      },
+      {
+        "name": "Club Phone Public",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Updated",
+        "computed": false
+      },
+      {
+        "name": "Applicant",
+        "computed": false
+      },
+      {
+        "name": "Applicant Phone",
+        "computed": false
+      },
+      {
+        "name": "Applicant Email",
+        "computed": false
+      },
+      {
+        "name": "Applicant Role",
+        "computed": false
+      },
+      {
+        "name": "EIN",
+        "computed": false
+      },
+      {
+        "name": "FPPC",
+        "computed": false
+      },
+      {
+        "name": "Dues",
+        "computed": false
+      },
+      {
+        "name": "Roster",
+        "computed": false
+      },
+      {
+        "name": "Officers",
+        "computed": false
+      },
+      {
+        "name": "Postal Address",
+        "computed": false
+      },
+      {
+        "name": "Bylaws Sent",
+        "computed": false
+      },
+      {
+        "name": "Bylaws",
+        "computed": false
+      },
+      {
+        "name": "Twitter Image",
+        "computed": false
+      },
+      {
+        "name": "Newsfeed",
+        "computed": false
+      },
+      {
+        "name": "Gender",
+        "computed": false
+      },
+      {
+        "name": "Map",
+        "computed": true
+      },
+      {
+        "name": "Adherence Rule",
+        "computed": false
+      },
+      {
+        "name": "FullText",
+        "computed": true
+      },
+      {
+        "name": "Zoom Link",
+        "computed": false
+      }
+    ],
+    "views": [
+      {
+        "name": "Gender of President",
+        "layout": "bar chart",
+        "hiddenColumns": 28,
+        "hasFilter": false
+      }
+    ],
+    "publication": "hold-private-review"
+  }
+]

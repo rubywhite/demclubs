@@ -1,0 +1,462 @@
+[
+  {
+    "title": "Home",
+    "url": "/",
+    "sourceId": "pages/section-xnfcxvsPzi",
+    "parent": null,
+    "file": "content/coda-home.md",
+    "group": "resources",
+    "sourceHidden": false,
+    "modified": 1770341092.806
+  },
+  {
+    "title": "Club Manual",
+    "url": "/club-manual/",
+    "sourceId": "pages/section-oavA1q2Uxq",
+    "parent": "/",
+    "file": "content/club-manual.md",
+    "group": "manual",
+    "sourceHidden": false,
+    "modified": 1770341507.641
+  },
+  {
+    "title": "Chartered Democratic Clubs",
+    "url": "/club-manual/chartered-democratic-clubs/",
+    "sourceId": "pages/section-1qEBVoIRnA",
+    "parent": "/club-manual/",
+    "file": "content/club-manual--chartered-democratic-clubs.md",
+    "group": "manual",
+    "sourceHidden": true,
+    "modified": 1589143620.361
+  },
+  {
+    "title": "Establishing a Democratic Club",
+    "url": "/club-manual/establishing-a-democratic-club/",
+    "sourceId": "pages/section-tK5DXPY1yA",
+    "parent": "/club-manual/",
+    "file": "content/club-manual--establishing-a-democratic-club.md",
+    "group": "manual",
+    "sourceHidden": true,
+    "modified": 1656470511.552
+  },
+  {
+    "title": "Chartering",
+    "url": "/club-manual/chartering/",
+    "sourceId": "pages/section-BnlIlT7SFI",
+    "parent": "/club-manual/",
+    "file": "content/club-manual--chartering.md",
+    "group": "manual",
+    "sourceHidden": true,
+    "modified": 1656470511.552
+  },
+  {
+    "title": "Club Organization",
+    "url": "/club-manual/club-organization/",
+    "sourceId": "pages/section-gBtYhardPC",
+    "parent": "/club-manual/",
+    "file": "content/club-manual--club-organization.md",
+    "group": "manual",
+    "sourceHidden": false,
+    "modified": 1770341833.231
+  },
+  {
+    "title": "Club Finances",
+    "url": "/club-manual/club-finances/",
+    "sourceId": "pages/section-dPN9oIObD3",
+    "parent": "/club-manual/",
+    "file": "content/club-manual--club-finances.md",
+    "group": "manual",
+    "sourceHidden": false,
+    "modified": 1770340241.898
+  },
+  {
+    "title": "Communications",
+    "url": "/club-manual/communications/",
+    "sourceId": "pages/section-P1M-vkp0uj",
+    "parent": "/club-manual/",
+    "file": "content/club-manual--communications.md",
+    "group": "manual",
+    "sourceHidden": true,
+    "modified": 1770340408.948
+  },
+  {
+    "title": "Meetings",
+    "url": "/club-manual/meetings/",
+    "sourceId": "pages/section-ubJD1AjekB",
+    "parent": "/club-manual/",
+    "file": "content/club-manual--meetings.md",
+    "group": "manual",
+    "sourceHidden": false,
+    "modified": 1770342118.905
+  },
+  {
+    "title": "Permanent Address and Phone",
+    "url": "/club-manual/permanent-address-and-phone/",
+    "sourceId": "pages/section-Rj6JbSl_Tu",
+    "parent": "/club-manual/",
+    "file": "content/club-manual--permanent-address-and-phone.md",
+    "group": "manual",
+    "sourceHidden": false,
+    "modified": 1656470511.552
+  },
+  {
+    "title": "Political Action",
+    "url": "/club-manual/political-action/",
+    "sourceId": "pages/section-KOjYfigqCJ",
+    "parent": "/club-manual/",
+    "file": "content/club-manual--political-action.md",
+    "group": "manual",
+    "sourceHidden": false,
+    "modified": 1770340498.172
+  },
+  {
+    "title": "Ranked Choice Voting",
+    "url": "/club-manual/ranked-choice-voting/",
+    "sourceId": "pages/section--i2QLez7Ai",
+    "parent": "/club-manual/",
+    "file": "content/club-manual--ranked-choice-voting.md",
+    "group": "manual",
+    "sourceHidden": false,
+    "modified": 1770341930.041
+  },
+  {
+    "title": "Rules for Effective Meetings",
+    "url": "/club-manual/rules-for-effective-meetings/",
+    "sourceId": "pages/section-Lux-AVsiXE",
+    "parent": "/club-manual/",
+    "file": "content/club-manual--rules-for-effective-meetings.md",
+    "group": "manual",
+    "sourceHidden": false,
+    "modified": 1713666160.822
+  },
+  {
+    "title": "Endorsements",
+    "url": "/club-manual/endorsements/",
+    "sourceId": "pages/section-6SvV8c6gw1",
+    "parent": "/club-manual/",
+    "file": "content/club-manual--endorsements.md",
+    "group": "manual",
+    "sourceHidden": false,
+    "modified": 1771640112.739
+  },
+  {
+    "title": "Finance and Legal Compliance",
+    "url": "/club-manual/finance-and-legal-compliance/",
+    "sourceId": "pages/section-7paMoVfXLo",
+    "parent": "/club-manual/",
+    "file": "content/club-manual--finance-and-legal-compliance.md",
+    "group": "manual",
+    "sourceHidden": false,
+    "modified": 1771640560.134
+  },
+  {
+    "title": "Club Development",
+    "url": "/club-manual/club-development/",
+    "sourceId": "pages/section-MXlsXm3qS8",
+    "parent": "/club-manual/",
+    "file": "content/club-manual--club-development.md",
+    "group": "manual",
+    "sourceHidden": false,
+    "modified": 1771640756.264
+  },
+  {
+    "title": "Diversity, Equity, and Inclusion",
+    "url": "/club-manual/diversity-equity-and-inclusion/",
+    "sourceId": "pages/section-kb6oFSoXlZ",
+    "parent": "/club-manual/",
+    "file": "content/club-manual--diversity-equity-and-inclusion.md",
+    "group": "manual",
+    "sourceHidden": false,
+    "modified": 1633518972.003
+  },
+  {
+    "title": "Party Structure and Resources",
+    "url": "/club-manual/party-structure-and-resources/",
+    "sourceId": "pages/section-Pb8eOORfq0",
+    "parent": "/club-manual/",
+    "file": "content/club-manual--party-structure-and-resources.md",
+    "group": "manual",
+    "sourceHidden": true,
+    "modified": 1656470511.552
+  },
+  {
+    "title": "Appendices",
+    "url": "/club-manual/appendices/",
+    "sourceId": "pages/section-VZwDtxc4la",
+    "parent": "/club-manual/",
+    "file": "content/club-manual--appendices.md",
+    "group": "manual",
+    "sourceHidden": true,
+    "modified": 1589148890.952
+  },
+  {
+    "title": "Club of the Year",
+    "url": "/club-manual/appendices/club-of-the-year/",
+    "sourceId": "pages/section-kwMy_CMKoc",
+    "parent": "/club-manual/appendices/",
+    "file": "content/club-manual--appendices--club-of-the-year.md",
+    "group": "manual",
+    "sourceHidden": true,
+    "modified": 1656470511.552
+  },
+  {
+    "title": "Club Rules",
+    "url": "/club-manual/appendices/club-rules/",
+    "sourceId": "pages/section-UyRnurA21-",
+    "parent": "/club-manual/appendices/",
+    "file": "content/club-manual--appendices--club-rules.md",
+    "group": "manual",
+    "sourceHidden": true,
+    "modified": 1589047548.354
+  },
+  {
+    "title": "Council of Democratic Clubs",
+    "url": "/club-manual/appendices/council-of-democratic-clubs/",
+    "sourceId": "pages/section-J7G7vQ57gJ",
+    "parent": "/club-manual/appendices/",
+    "file": "content/club-manual--appendices--council-of-democratic-clubs.md",
+    "group": "manual",
+    "sourceHidden": true,
+    "modified": 1771640869.199
+  },
+  {
+    "title": "Downloads",
+    "url": "/club-manual/appendices/downloads/",
+    "sourceId": "pages/section-UFbdFLEu5J",
+    "parent": "/club-manual/appendices/",
+    "file": "content/club-manual--appendices--downloads.md",
+    "group": "manual",
+    "sourceHidden": true,
+    "modified": 1656470511.552
+  },
+  {
+    "title": "Liability Insurance",
+    "url": "/club-manual/appendices/liability-insurance/",
+    "sourceId": "pages/section-yd-G0yf_fk",
+    "parent": "/club-manual/appendices/",
+    "file": "content/club-manual--appendices--liability-insurance.md",
+    "group": "manual",
+    "sourceHidden": true,
+    "modified": 1656470511.552
+  },
+  {
+    "title": "Sample Bylaws",
+    "url": "/club-manual/appendices/sample-bylaws/",
+    "sourceId": "pages/section-ziXXaHdZa-",
+    "parent": "/club-manual/appendices/",
+    "file": "content/club-manual--appendices--sample-bylaws.md",
+    "group": "manual",
+    "sourceHidden": true,
+    "modified": 1589143234.435
+  },
+  {
+    "title": "Sample Club Membership Form",
+    "url": "/club-manual/appendices/sample-club-membership-form/",
+    "sourceId": "pages/section-vxJ7kVGZWz",
+    "parent": "/club-manual/appendices/",
+    "file": "content/club-manual--appendices--sample-club-membership-form.md",
+    "group": "manual",
+    "sourceHidden": true,
+    "modified": 1589146412.871
+  },
+  {
+    "title": "District Lookups",
+    "url": "/club-manual/appendices/district-lookups/",
+    "sourceId": "pages/section-On2Bo_Cx7A",
+    "parent": "/club-manual/appendices/",
+    "file": "content/club-manual--appendices--district-lookups.md",
+    "group": "manual",
+    "sourceHidden": true,
+    "modified": 1768521737.888
+  },
+  {
+    "title": "Tech Tools",
+    "url": "/tech-tools/",
+    "sourceId": "pages/section-iwmIBfHVV8",
+    "parent": "/",
+    "file": "content/tech-tools.md",
+    "group": "tools",
+    "sourceHidden": false,
+    "modified": 1770339675.691
+  },
+  {
+    "title": "Back office",
+    "url": "/tech-tools/back-office/",
+    "sourceId": "pages/section--sNh5bAsBS",
+    "parent": "/tech-tools/",
+    "file": "content/tech-tools--back-office.md",
+    "group": "tools",
+    "sourceHidden": false,
+    "modified": 1749354216.864
+  },
+  {
+    "title": "Conferencing",
+    "url": "/tech-tools/conferencing/",
+    "sourceId": "pages/section-EYxzqDj7u3",
+    "parent": "/tech-tools/",
+    "file": "content/tech-tools--conferencing.md",
+    "group": "tools",
+    "sourceHidden": false,
+    "modified": 1745977321.647
+  },
+  {
+    "title": "Facetime",
+    "url": "/tech-tools/conferencing/facetime/",
+    "sourceId": "pages/section-bj6gwDCWKO",
+    "parent": "/tech-tools/conferencing/",
+    "file": "content/tech-tools--conferencing--facetime.md",
+    "group": "tools",
+    "sourceHidden": false,
+    "modified": 1700017539.011
+  },
+  {
+    "title": "FreeConferenceCall.com",
+    "url": "/tech-tools/conferencing/freeconferencecall-com/",
+    "sourceId": "pages/section-VFUJWgxD9f",
+    "parent": "/tech-tools/conferencing/",
+    "file": "content/tech-tools--conferencing--freeconferencecall-com.md",
+    "group": "tools",
+    "sourceHidden": false,
+    "modified": 1591914055.206
+  },
+  {
+    "title": "Google Meet",
+    "url": "/tech-tools/conferencing/google-meet/",
+    "sourceId": "pages/section-VK1XUgYEBT",
+    "parent": "/tech-tools/conferencing/",
+    "file": "content/tech-tools--conferencing--google-meet.md",
+    "group": "tools",
+    "sourceHidden": false,
+    "modified": 1740247940.463
+  },
+  {
+    "title": "Jitsi Meet",
+    "url": "/tech-tools/conferencing/jitsi-meet/",
+    "sourceId": "pages/section-igIstFHpKR",
+    "parent": "/tech-tools/conferencing/",
+    "file": "content/tech-tools--conferencing--jitsi-meet.md",
+    "group": "tools",
+    "sourceHidden": false,
+    "modified": 1745977335.757
+  },
+  {
+    "title": "MS Teams",
+    "url": "/tech-tools/conferencing/ms-teams/",
+    "sourceId": "pages/section-2o2vqLFPvm",
+    "parent": "/tech-tools/conferencing/",
+    "file": "content/tech-tools--conferencing--ms-teams.md",
+    "group": "tools",
+    "sourceHidden": false,
+    "modified": 1740248531.097
+  },
+  {
+    "title": "Signal",
+    "url": "/tech-tools/conferencing/signal/",
+    "sourceId": "pages/section-7WBbP4GCUm",
+    "parent": "/tech-tools/conferencing/",
+    "file": "content/tech-tools--conferencing--signal.md",
+    "group": "tools",
+    "sourceHidden": false,
+    "modified": 1740249351.668
+  },
+  {
+    "title": "Zoom",
+    "url": "/tech-tools/conferencing/zoom/",
+    "sourceId": "pages/section-s38IwYjMt9",
+    "parent": "/tech-tools/conferencing/",
+    "file": "content/tech-tools--conferencing--zoom.md",
+    "group": "tools",
+    "sourceHidden": false,
+    "modified": 1758082742.953
+  },
+  {
+    "title": "Email",
+    "url": "/tech-tools/email/",
+    "sourceId": "pages/section-2XtxRgF6IB",
+    "parent": "/tech-tools/",
+    "file": "content/tech-tools--email.md",
+    "group": "tools",
+    "sourceHidden": false,
+    "modified": 1757999896.908
+  },
+  {
+    "title": "Events",
+    "url": "/tech-tools/events/",
+    "sourceId": "pages/section-qOJiedVG3Z",
+    "parent": "/tech-tools/",
+    "file": "content/tech-tools--events.md",
+    "group": "tools",
+    "sourceHidden": false,
+    "modified": 1740270008.788
+  },
+  {
+    "title": "Hybrid Meetings",
+    "url": "/tech-tools/hybrid-meetings/",
+    "sourceId": "pages/section-OP5FFAChpy",
+    "parent": "/tech-tools/",
+    "file": "content/tech-tools--hybrid-meetings.md",
+    "group": "tools",
+    "sourceHidden": false,
+    "modified": 1768007055.128
+  },
+  {
+    "title": "Online Voting",
+    "url": "/tech-tools/online-voting/",
+    "sourceId": "pages/section-LkVcSf3dDc",
+    "parent": "/tech-tools/",
+    "file": "content/tech-tools--online-voting.md",
+    "group": "tools",
+    "sourceHidden": false,
+    "modified": 1740247372.182
+  },
+  {
+    "title": "Payments",
+    "url": "/tech-tools/payments/",
+    "sourceId": "pages/section-lpT27TG1HK",
+    "parent": "/tech-tools/",
+    "file": "content/tech-tools--payments.md",
+    "group": "tools",
+    "sourceHidden": false,
+    "modified": 1747165326.271
+  },
+  {
+    "title": "Social Media",
+    "url": "/tech-tools/social-media/",
+    "sourceId": "pages/section-P78iORWVmG",
+    "parent": "/tech-tools/",
+    "file": "content/tech-tools--social-media.md",
+    "group": "tools",
+    "sourceHidden": false,
+    "modified": 1740269689.185
+  },
+  {
+    "title": "Websites",
+    "url": "/tech-tools/websites/",
+    "sourceId": "pages/section-ZuqaM1JHpQ",
+    "parent": "/tech-tools/",
+    "file": "content/tech-tools--websites.md",
+    "group": "tools",
+    "sourceHidden": false,
+    "modified": 1757999870.648
+  },
+  {
+    "title": "Links",
+    "url": "/resources/",
+    "sourceId": "pages/section-VXDEfPHWX_",
+    "parent": "/",
+    "file": "content/resources.md",
+    "group": "resources",
+    "sourceHidden": false,
+    "modified": 1770339950.787
+  },
+  {
+    "title": "Videos",
+    "url": "/resources/videos/",
+    "sourceId": "pages/section-RKeN6vZ5Tv",
+    "parent": null,
+    "file": "content/resources--videos.md",
+    "group": "resources",
+    "sourceHidden": true,
+    "modified": 1656470511.552
+  }
+]

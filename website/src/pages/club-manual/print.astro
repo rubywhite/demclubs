@@ -1,0 +1,6 @@
+---
+import Site from '../../layouts/Site.astro';
+import {entries,render} from '../../lib/content.js';
+const chapters=entries.filter(e=>e.group==='manual' && e.url!=='/club-manual/');
+---
+<Site title="Complete Club Manual" section="manual"><main id="main" class="print-manual"><h1>Club Manual</h1><p class="lead">San Diego Dem Clubs</p><p>This reading edition brings every manual chapter and appendix together. Use your browser’s print command to print or save a PDF.</p><p><a href="/club-manual/">Return to chapter navigation</a></p>{chapters.map(e=><section class="print-chapter"><h2><a href={e.url}>{e.title}</a></h2>{e.title==='Sample Bylaws'&&<p class="source-note">Annotations referenced by the source introduction were not returned in the Coda export.</p>}<div class="prose" set:html={render(e).html}/></section>)}</main></Site>

@@ -1,0 +1,200 @@
+{
+  "asset-001": {
+    "status": "external-reference",
+    "error": "HTTP 403"
+  },
+  "asset-003": {
+    "path": "/media/coda/asset-003.pdf",
+    "bytes": 520911,
+    "type": "application/pdf",
+    "sha256": "ad6e089964d58efbad375551dc1074f7763e4e9608a8b591a861c9839698d3df",
+    "status": "downloaded"
+  },
+  "asset-002": {
+    "path": "/media/coda/asset-002.pdf",
+    "bytes": 520911,
+    "type": "application/pdf",
+    "sha256": "ad6e089964d58efbad375551dc1074f7763e4e9608a8b591a861c9839698d3df",
+    "status": "downloaded"
+  },
+  "asset-004": {
+    "path": "/media/coda/asset-004.pdf",
+    "bytes": 5598244,
+    "type": "application/pdf",
+    "sha256": "0d5d728c229bb2faff0dcc6b1fed0a673b3bef57b133c81d11c1f1e477469678",
+    "status": "downloaded"
+  },
+  "asset-008": {
+    "path": "/media/coda/asset-008.docx",
+    "bytes": 12059,
+    "type": "application/vnd.openxmlformats-officedocument.wordprocessingml",
+    "sha256": "910c201a4d08ed029934348a327f5a096e5dd0284ee46483deb81a093cc7aaae",
+    "status": "downloaded"
+  },
+  "asset-005": {
+    "path": "/media/coda/asset-005.pdf",
+    "bytes": 2684349,
+    "type": "application/pdf",
+    "sha256": "07306e05dfae099800a2bbb649112b963e8d5b2ef47680cdaac62acfd0b58f7d",
+    "status": "downloaded"
+  },
+  "asset-006": {
+    "path": "/media/coda/asset-006.pdf",
+    "bytes": 73299,
+    "type": "application/pdf",
+    "sha256": "49f907e8ce038a960b743ea99d769f142eec57f6c59d3b7838ff9d47a63411a7",
+    "status": "downloaded"
+  },
+  "asset-007": {
+    "path": "/media/coda/asset-007.pdf",
+    "bytes": 67444,
+    "type": "application/pdf",
+    "sha256": "a7cc31fbe4db7d857b2872bee8816228e48fc2ed995819195c0babcaf38bb2a9",
+    "status": "downloaded"
+  },
+  "asset-009": {
+    "path": "/media/coda/asset-009.pdf",
+    "bytes": 48259,
+    "type": "application/pdf",
+    "sha256": "64115f1fa2460aa55b2afba0015daadd1dc481e8dd9430d337543fa44ac1dfbb",
+    "status": "downloaded"
+  },
+  "asset-012": {
+    "path": "/media/coda/asset-012.pdf",
+    "bytes": 47814,
+    "type": "application/pdf",
+    "sha256": "b61aa75cfa5f1c168bd995616f9742c5dc772fd680fe8be45b545e540c21951a",
+    "status": "downloaded"
+  },
+  "asset-011": {
+    "path": "/media/coda/asset-011.pdf",
+    "bytes": 264565,
+    "type": "application/pdf",
+    "sha256": "c9cd10673cfd35fd2bdee2cec6bf0bd79dfe3a3a4dc3853766254ca995beded1",
+    "status": "downloaded"
+  },
+  "asset-010": {
+    "path": "/media/coda/asset-010.pdf",
+    "bytes": 114292,
+    "type": "application/pdf",
+    "sha256": "3608d4c7065bed94f006b6c12ddc323ee111a682db40aaf39c563b4d15986e4a",
+    "status": "downloaded"
+  },
+  "asset-015": {
+    "path": "/media/coda/asset-015.pdf",
+    "bytes": 106323,
+    "type": "application/pdf",
+    "sha256": "4d520748019db2a01a01d18dcc94b3ceb4400a1f7308892609d83e28614c9587",
+    "status": "downloaded"
+  },
+  "asset-014": {
+    "path": "/media/coda/asset-014.pdf",
+    "bytes": 518203,
+    "type": "application/pdf",
+    "sha256": "95b23581c9e5cdc110d17f30bed92eb136f2202dac27338790be1366ebae4173",
+    "status": "downloaded"
+  },
+  "asset-013": {
+    "path": "/media/coda/asset-013.pdf",
+    "bytes": 747536,
+    "type": "application/pdf",
+    "sha256": "1835d6005688b62eab0bb53dfe27c1f5c6818eb9776b8d8c6e03604cd9d6feaf",
+    "status": "downloaded"
+  },
+  "asset-016": {
+    "path": "/media/coda/asset-016.pdf",
+    "bytes": 1298712,
+    "type": "application/pdf",
+    "sha256": "2d7d1633f69f8fade2e3972dad2b050906df9430494fa4d21b73ca2faace3429",
+    "status": "downloaded"
+  },
+  "asset-017": {
+    "path": "/media/coda/asset-017.jpg",
+    "bytes": 200266,
+    "type": "image/jpeg",
+    "sha256": "17a4e6802a8cc8ef569c2a43c1983aba8a804bd2785c0b1e1fb05f084f6f25cb",
+    "status": "downloaded"
+  },
+  "asset-020": {
+    "path": "/media/coda/asset-020.png",
+    "bytes": 144666,
+    "type": "image/png",
+    "sha256": "323484078094e211a8b4dc4b5bc7603828209b75c82a4288c08d7eb67eb122bf",
+    "status": "downloaded"
+  },
+  "asset-018": {
+    "path": "/media/coda/asset-018.pdf",
+    "bytes": 1840392,
+    "type": "application/pdf",
+    "sha256": "85a86b48e8a33ba3eebaaf6a5664bd61bca57bd3877041103153e5218212d7c1",
+    "status": "downloaded"
+  },
+  "asset-019": {
+    "path": "/media/coda/asset-019.docx",
+    "bytes": 3862312,
+    "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "sha256": "2508faa0648d747996d4ea9d21f12875323a5b1678ba6c40470c43ba29d253a8",
+    "status": "downloaded"
+  },
+  "asset-021": {
+    "path": "/media/coda/asset-021.png",
+    "bytes": 201151,
+    "type": "image/png",
+    "sha256": "4995b8e7e1425cebaa107661c98165f12175ad860784d4fcf27e4de5b7938d76",
+    "status": "downloaded"
+  },
+  "asset-022": {
+    "path": "/media/coda/asset-022.png",
+    "bytes": 631162,
+    "type": "image/png",
+    "sha256": "e58868a67ad7d28310403f8bb3e9a3c06c7423f83d59cfc26ccfb248b78155a3",
+    "status": "downloaded"
+  },
+  "asset-023": {
+    "path": "/media/coda/asset-023.png",
+    "bytes": 566924,
+    "type": "image/png",
+    "sha256": "a3e9c61fc85977273086b08a6f38a0fb7b90d5ae6363d9d8062818666847c60a",
+    "status": "downloaded"
+  },
+  "asset-024": {
+    "path": "/media/coda/asset-024.png",
+    "bytes": 189334,
+    "type": "image/png",
+    "sha256": "d0286e44acf00a0d1f840808a157ca58702e2f64c75e9e3beacad8f8b98e2a97",
+    "status": "downloaded"
+  },
+  "asset-025": {
+    "path": "/media/coda/asset-025.png",
+    "bytes": 371461,
+    "type": "image/png",
+    "sha256": "7ed69c354c18033609e175f29b1a4c3f53d0a774b12b4624a29754eda0deae0d",
+    "status": "downloaded"
+  },
+  "asset-026": {
+    "status": "external-reference",
+    "error": "HTTP 404"
+  },
+  "asset-031": {
+    "status": "external-reference",
+    "error": "HTML response; permission or download page, not an asset"
+  },
+  "asset-030": {
+    "status": "external-reference",
+    "error": "HTML response; permission or download page, not an asset"
+  },
+  "asset-033": {
+    "path": "/media/coda/asset-033.pdf",
+    "bytes": 3334283,
+    "type": "application/pdf",
+    "sha256": "f8b27efecf76a72b0ac07295db496a5ef2c814937daaaaa86d8ad69c19a6a949",
+    "status": "downloaded"
+  },
+  "asset-032": {
+    "path": "/media/coda/asset-032.pdf",
+    "bytes": 17779715,
+    "type": "application/pdf",
+    "sha256": "c62f051b1246ebeb4ead07fda13d2a5110e99b24ca34b69eb1c2823e86284ac7",
+    "status": "downloaded"
+  }
+}

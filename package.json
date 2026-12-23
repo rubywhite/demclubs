@@ -5,11 +5,14 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/clean-dist.mjs && tsc -b && vite build && node scripts/copy-landing.mjs",
+    "build": "npm run build:bylaws && npm run build:website && node scripts/merge-site.mjs && node scripts/validate-site.mjs",
     "test": "vitest run",
     "test:watch": "vitest",
     "research": "node scripts/research-corpus.mjs",
-    "skill:package": "node scripts/package-skill.mjs"
+    "skill:package": "node scripts/package-skill.mjs",
+    "build:bylaws": "node scripts/clean-dist.mjs && tsc -b && vite build && node scripts/copy-landing.mjs",
+    "build:website": "npm --prefix website run build",
+    "preview:site": "node scripts/preview-site.mjs"
   },
   "dependencies": {
     "docx": "^9.5.1",
@@ -33,5 +36,11 @@
     "typescript": "^5.9.2",
     "vite": "^7.1.7",
     "vitest": "^3.2.4"
+  },
+  "workspaces": [
+    "website"
+  ],
+  "engines": {
+    "node": ">=22.23.4"
   }
 }

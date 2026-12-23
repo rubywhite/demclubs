@@ -1,0 +1,318 @@
+[
+  {
+    "origin": "https://coda.io/blobs/docs/0im_UNe_ZY/blobs/bl-QOA1EMO6HT/7e01e1f1292749a38755588c69887c534fc5875dc2041c0e2a2aac4e8924523116073929111521ddabfb20d086d8a0485d5b60dd221e5e802cde94f6a4fcbb64ef63470062704bc799b42b8cde7b2550559dbe8206f8ab15674d334d2886402394cfc652",
+    "owners": [
+      "pages/section-xnfcxvsPzi"
+    ],
+    "kind": "cover",
+    "name": "",
+    "id": "asset-001",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://drive.google.com/open?id=15wt4cz9NpcY-PW04I98kC5RFwMoWfk-W",
+    "owners": [
+      "pages/section--i2QLez7Ai",
+      "tables/grid--rnuDRLir9"
+    ],
+    "kind": "reference",
+    "name": "PDF",
+    "id": "asset-002",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://coda.io/blobs/docs/0im_UNe_ZY/blobs/bl-ycs_XpXtJt/8618d703e620c82efcf58a369361277d13e50c416e93e53e96c3c2ccaf1e013e1e32f0d93b30cae9812c848e8fe16d50e2afb6671f1c8dc1879ec00a74d2b352aff666ecd420e0354a24d48f65bf285e492aa1bfb95a209442b4fe21b28287f102b940ad",
+    "owners": [
+      "pages/section--i2QLez7Ai"
+    ],
+    "kind": "reference",
+    "name": "",
+    "id": "asset-003",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://drive.google.com/open?id=1yLWqfQ5ibX-zzKVOJmq4UgC7exgtCsB1",
+    "owners": [
+      "pages/section--i2QLez7Ai",
+      "tables/grid-Bpu3ZwOCJ1",
+      "pages/section-85ZTwn1fUE/tables/table-FwkpZN3BqQ",
+      "pages/section-60jXsEty2D/tables/table-EFVNbV9nxN",
+      "pages/section-VtSb4A5afL/tables/table-F8ZVaTi8ho",
+      "pages/section-zxDLZCMj73/tables/table-QO6Wn4nwqj",
+      "pages/section-bFrTr4KdFm/tables/table-YxE366t3Me",
+      "pages/section-DRkgPpwtxc/tables/table-6Oe6GnTXuK"
+    ],
+    "kind": "reference",
+    "name": "Bylaws",
+    "id": "asset-004",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://coda.io/blobs/docs/0im_UNe_ZY/blobs/bl-ecNslMT4B4/40ae8250f668318ab37fb8aae331147f7d7bba1f539064658775c9deb14350d2190e09b7426e629517c332ee6c080d3fa76dd7b5f43b85d4381b068b3ded6b0c110e51473981295096a49ccaf80e803d24fd91bf38aabb1f1050b4e2e297ff7fc5f8e7e4",
+    "owners": [
+      "pages/section--i2QLez7Ai"
+    ],
+    "kind": "reference",
+    "name": "",
+    "id": "asset-005",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://dwcsd.files.wordpress.com/2018/03/dwc-sd-policy.pdf",
+    "owners": [
+      "pages/section-6SvV8c6gw1"
+    ],
+    "kind": "reference",
+    "name": "",
+    "id": "asset-006",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://dwcsd.files.wordpress.com/2018/03/sdwc-endorsement-questionnaire-2017-final.pdf",
+    "owners": [
+      "pages/section-6SvV8c6gw1"
+    ],
+    "kind": "reference",
+    "name": "",
+    "id": "asset-007",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://dwcsd.files.wordpress.com/2018/03/sdwc-endorsement-questionnaire-2017-final-2.docx",
+    "owners": [
+      "pages/section-6SvV8c6gw1"
+    ],
+    "kind": "reference",
+    "name": "",
+    "id": "asset-008",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://drive.google.com/file/d/0ByDVoPF8B_XoTVBQeWZGd0lxaEk/view?usp=sharing",
+    "owners": [
+      "pages/section-6SvV8c6gw1",
+      "tables/grid--rnuDRLir9"
+    ],
+    "kind": "reference",
+    "name": "PDF",
+    "id": "asset-009",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://drive.google.com/file/d/0ByDVoPF8B_XoTkpNNlNqb2pQbm8/view?usp=sharing",
+    "owners": [
+      "pages/section-6SvV8c6gw1",
+      "tables/grid--rnuDRLir9"
+    ],
+    "kind": "reference",
+    "name": "PDF",
+    "id": "asset-010",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://drive.google.com/file/d/0ByDVoPF8B_XoZ2ZDWkltVW91bEE/view?usp=sharing",
+    "owners": [
+      "pages/section-6SvV8c6gw1",
+      "tables/grid--rnuDRLir9"
+    ],
+    "kind": "reference",
+    "name": "PDF",
+    "id": "asset-011",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://drive.google.com/file/d/0ByDVoPF8B_XoMmtFbmJzMUpCWVE/view?usp=sharing",
+    "owners": [
+      "pages/section-6SvV8c6gw1",
+      "tables/grid--rnuDRLir9"
+    ],
+    "kind": "reference",
+    "name": "PDF",
+    "id": "asset-012",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://drive.google.com/file/d/14JCKfsuRgzuz7QGDRGRdszpG1gVC_68L/view?usp=sharing",
+    "owners": [
+      "pages/section-6SvV8c6gw1",
+      "tables/grid--rnuDRLir9"
+    ],
+    "kind": "reference",
+    "name": "Endorsements (PDF)",
+    "id": "asset-013",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://drive.google.com/file/d/1zcqeIyL_bTna0bwJO1ASGtILMQ7OjF9r/view?usp=sharing",
+    "owners": [
+      "pages/section-7paMoVfXLo",
+      "tables/grid--rnuDRLir9"
+    ],
+    "kind": "reference",
+    "name": "Club Finance Fundamentals (PDF)",
+    "id": "asset-014",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://drive.google.com/file/d/1idPGSezhlb6nQYAq4qhidFUnutkToksD/view?usp=sharing",
+    "owners": [
+      "pages/section-7paMoVfXLo",
+      "tables/grid--rnuDRLir9"
+    ],
+    "kind": "reference",
+    "name": "Political Organizations Reporting Requirements (PDF)",
+    "id": "asset-015",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://drive.google.com/file/d/1Ex58fSs92iV_EDx3OrQh8-PR1lq7dbVz/view?usp=sharing",
+    "owners": [
+      "pages/section-kb6oFSoXlZ",
+      "pages/section-fb44PW6C_H"
+    ],
+    "kind": "reference",
+    "name": "",
+    "id": "asset-016",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://coda.io/blobs/docs/0im_UNe_ZY/blobs/bl-rHNwiGOHnA/4fff883c6a78ccefaa92d5557d0f132319e7bcd34efd258b98102f19c93c627a65fe8930c3651479cd44e0c29d578e87c2733b7d2f76b259dcc28efad0d785437255949c13e351b02e4d9016f6510512765699bf6e7514a9e4c7007cb284499a1b2abfc6",
+    "owners": [
+      "pages/section-VK1XUgYEBT"
+    ],
+    "kind": "reference",
+    "name": "",
+    "id": "asset-017",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://drive.google.com/file/d/1r7j214RD_UjMNC-ic4dGSeMI2jjBwEdj/view?usp=sharing",
+    "owners": [
+      "pages/section-s38IwYjMt9"
+    ],
+    "kind": "reference",
+    "name": "",
+    "id": "asset-018",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://drive.google.com/file/d/12e6WuE1pDCafwCdbulfkvBEP8ARP_SYE/view?usp=sharing",
+    "owners": [
+      "pages/section-s38IwYjMt9"
+    ],
+    "kind": "reference",
+    "name": "",
+    "id": "asset-019",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://coda.io/blobs/docs/0im_UNe_ZY/blobs/bl-Eg6Wd6slgh/423971992a47265b94bd3e7c518317188661b1d1479e69258591652ed677b22192fd9def584293b4aaaafea2ab45e7ea6aca61c2151e7d84891f8de78ad5f0b703e25553d921a92d46b1ae702a5386254305df047ed0ae5d944d1d8f4585cf807efebbed",
+    "owners": [
+      "pages/section-OP5FFAChpy"
+    ],
+    "kind": "reference",
+    "name": "",
+    "id": "asset-020",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://coda.io/blobs/docs/0im_UNe_ZY/blobs/bl-3A9nU24SMJ/20b3eaee61991e4c1a76f9ab6e2528a2be0c1ec71afb931b400afce4d4ad69dd18231b752eda0f96f898c5665de182749ddd4ac913fe8e898243f3fcb89a0a66dcc2402378f68bab1313f89963f62155cb3b2286acc7907d8c3db94551f10b0a754fbc73",
+    "owners": [
+      "pages/section-OP5FFAChpy"
+    ],
+    "kind": "reference",
+    "name": "",
+    "id": "asset-021",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://coda.io/blobs/docs/0im_UNe_ZY/blobs/bl-zCr27VD35t/06c828be1ce535274ceab37508eb6cfe5672f20afc37804b418767f41e3f6f19273c451dac0a4bdda9009d37c70cff7ac419c0d944fad6de8e50fc5dca2dc9896e75bbe3dd5c94300b74532f64afad9b15910e8b62ebbf4d9f5afc2608a8e025d73f65a3",
+    "owners": [
+      "pages/section-OP5FFAChpy"
+    ],
+    "kind": "reference",
+    "name": "",
+    "id": "asset-022",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://coda.io/blobs/docs/0im_UNe_ZY/blobs/bl-vmmY0CNXW2/cfe67276370d1cf9fabb4d548976a6d4f3c69e6f57ac277931003fe92102f2f7753331e9d3a8b4f03ce45ea6f0d33a79a6e142767a4754f96d761a517c22fe76ec779db284d7c188204530f793d30d23b6b499fc24b24add953c23d6f9ca3bf312b21d3c",
+    "owners": [
+      "pages/section-OP5FFAChpy"
+    ],
+    "kind": "reference",
+    "name": "",
+    "id": "asset-023",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://coda.io/blobs/docs/0im_UNe_ZY/blobs/bl-tOU0KJDKoi/563e3f56044fc1e6331365ecbc124b5348e871668b3fb2734190a441fae598e2f4338bc33912c9d06ffd0056bf50285adcc5142eb4e06084c0b129ccc43c6755a9930acd42d1bed8bd22e8799fd1a950c0251cd1388659b6588a01080d2f3affeae967af",
+    "owners": [
+      "pages/section-OP5FFAChpy"
+    ],
+    "kind": "reference",
+    "name": "",
+    "id": "asset-024",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://coda.io/blobs/docs/0im_UNe_ZY/blobs/bl-XeSHGSWGkf/c8829f84c10d417e52874b40123ecf79496e0a5ee07f843f9a0215096992221c52c86758133ed1fc6638336226be388a73eade014ad0e4f399d2a89158c7902a0f10b00928f2d0857522fdbded9d1807b49049e6359a4858bf31a1f497275671e299dccf",
+    "owners": [
+      "pages/section-OP5FFAChpy"
+    ],
+    "kind": "reference",
+    "name": "",
+    "id": "asset-025",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://www.sdvote.com/voters/Eng/INTERNET%20ENG%20PERM%20AV%20APP.pdf",
+    "owners": [
+      "pages/section-VXDEfPHWX_"
+    ],
+    "kind": "reference",
+    "name": "",
+    "id": "asset-026",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://drive.google.com/file/d/0ByDVoPF8B_XoVFZXdmUzb2o4N3c/view?usp=sharing",
+    "owners": [
+      "tables/grid--rnuDRLir9"
+    ],
+    "kind": "table-cell",
+    "name": "Endorsement Practices (PDF)",
+    "id": "asset-030",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://drive.google.com/open?id=0ByDVoPF8B_XoODZwbGFlcEpRVGM",
+    "owners": [
+      "tables/grid--rnuDRLir9"
+    ],
+    "kind": "table-cell",
+    "name": "Endorsement Practices (.pptx)",
+    "id": "asset-031",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://drive.google.com/file/d/1ee-p0MR4pqPCRVyG7g3w-Y2HHTTwSwaf/view?usp=sharing",
+    "owners": [
+      "tables/grid--rnuDRLir9"
+    ],
+    "kind": "table-cell",
+    "name": "PDF",
+    "id": "asset-032",
+    "previewAllowed": true
+  },
+  {
+    "origin": "https://drive.google.com/file/d/1moVhUr6g8hKmqil_CMoN7t0Ng72khUE9/view?usp=sharing",
+    "owners": [
+      "tables/grid--rnuDRLir9"
+    ],
+    "kind": "table-cell",
+    "name": "Democratic Party Mechanics",
+    "id": "asset-033",
+    "previewAllowed": true
+  }
+]

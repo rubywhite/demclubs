@@ -1,0 +1,21 @@
+{
+  "reason": "User-approved demclubs.org header wordmark and link to site homepage; original baseline retained separately",
+  "files": {
+    "assets/documents-CqSnOytk.js": "2c2d570373210fc03bb885102179e2058aceb137d325595d190ee93992439945",
+    "assets/index-1xRKdSlv.css": "34a69b3e7835ed5f8580e13aafad5bbd938fc7f84304671ea760674de73eaeff",
+    "assets/index-IPr-2Q-M.js": "ff6d59515431a2ce5ef5f978abaed606db9047ee4daf03e6b3bcf844c62631fe",
+    "assets/pdf.worker.min-r-TJsTTt.mjs": "c964e291707ad492e6e90ff7f4f352b75e05ea2734c3dd3a80b94983b1b7ce3d",
+    "documentation/index.html": "1811b689f4422ea063c34720fe02002c089076019dc1a3d4caee71e15cd49337",
+    "downloads/demclubs-bylaws-v0.2.1.zip": "ac2d1bd770a5bad6cb01a68e1d8ed43e4cc3e4301c94256ff17857e855f7fb28",
+    "favicon.svg": "d334534256cd017ffb276c1f1d5ef2087bf0fda2efa3e86bba18c3a926b46882",
+    "index.html": "1811b689f4422ea063c34720fe02002c089076019dc1a3d4caee71e15cd49337",
+    "skills/demclubs-bylaws/SKILL.md": "eb1bc01360af8ba43a8179e6224b427692ea779069c5b50a41ab2665414a16f0",
+    "skills/demclubs-bylaws/assets/decision-record.md": "bdca2a979dc427ad93503eee7af16468fa6bba2d04c9746d203f4cd7951039c8",
+    "skills/demclubs-bylaws/assets/review-report.md": "a3759fe2f53c3af11a4b14e21b6b6ac674287f2bd4282809a8b2c9401256eb3b",
+    "skills/demclubs-bylaws/references/authority-and-sources.md": "8514cf14574e6ef507156e0787dca3dfc61ba18507a127dbe42dd12820ce001d",
+    "skills/demclubs-bylaws/references/cdp-requirements.md": "612825bf1f0fa76bbf4513cd7acfe23409a297d69194da35b6bf3fbe95261a57",
+    "skills/demclubs-bylaws/references/drafting-method.md": "38e2e6ccdd491a0789a4fc5e3aa90210500d746f535089e36cda8d93fea90377",
+    "skills/demclubs-bylaws/references/sdcdp-requirements.md": "65c7922f13eeac73ab08e10aa0e267ac8d4c77a2339ee5f38e57872c329ee3ef",
+    "skills/demclubs-bylaws/scripts/validate-bylaws.mjs": "c53b8acee6cb64bf127540c88b51e575fcaf526d45d7cde68bf16f4c02959cc5"
+  }
+}
